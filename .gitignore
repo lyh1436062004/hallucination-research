@@ -1,0 +1,41 @@
+# ============================================
+# D:\幻觉\ 研究项目 .gitignore
+# ============================================
+
+# === 用户决定不追踪的目录 ===
+# HaluMem 官方仓库(IAAR-Shanghai),嵌套 .git,数据 285MB,版本归官方
+github/HaluMem/
+# 别人的论文 PDF(版权敏感)
+Paper/
+# 别人的汇报材料(Slides + 微信图片,版权 + 隐私)
+PPT/
+
+# === Obsidian 配置和缓存(本地 IDE 状态)===
+**/.obsidian/
+**/.trash/
+
+# === 大文件兜底 ===
+# 数据集文件,建议放本地或 GitHub LFS
+*.jsonl
+
+# === Python / Jupyter ===
+__pycache__/
+*.pyc
+*.pyo
+.ipynb_checkpoints/
+*.egg-info/
+.venv/
+venv/
+env/
+.env
+
+# === 系统文件 ===
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# === 编辑器 / IDE ===
+.vscode/
+.idea/
+*.swp
+*~
