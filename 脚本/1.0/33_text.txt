@@ -1,0 +1,12 @@
+主 claim:
+  hallucination rate 下降。
+
+辅助 claim:
+  context tokens 下降；
+  决策 trace 可解释；
+  对 Memory Conflict / Dynamic Update 子集更有效。
+
+谨慎 claim:
+  QA accuracy 不一定全面提升；
+  omission 可能上升；
+  当 retriever 没有召回正确记忆时，A2 无法凭空恢复答案。

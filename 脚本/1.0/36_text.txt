@@ -1,0 +1,1 @@
+reliability_score(0-1, rolling average) + conflict_count

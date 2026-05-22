@@ -1,0 +1,17 @@
+Raw-RAG
+  原 memory system 返回 top-20，全部进入上下文。
+
+TopK-small
+  只取原 top-8，不做 A2。
+  作用：排除“只是上下文变短所以变好”的质疑。
+
+Relevance-only Filter
+  只用 lexical relevance，不用 temporal / conflict 规则。
+  作用：证明 A2 不是普通相关性过滤。
+
+A2-V0
+  lexical + slot + temporal dominance + counterevidence + abstention。
+
+Oracle Evidence
+  只作为分析上界，使用 HaluMem gold evidence。
+  不放主方法表，不能当实际方法。

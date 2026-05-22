@@ -1,0 +1,5 @@
+id
+text
+rank 或 retriever_score
+timestamp，可选但强烈建议
+metadata，可选

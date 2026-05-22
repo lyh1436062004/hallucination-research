@@ -1,0 +1,7 @@
+{
+  "memory_id": "mem_12",
+  "decision": "block",
+  "score": 0.31,
+  "reason_codes": ["LOW_QUERY_RELEVANCE", "STALE_DOMINATED_BY_NEWER_MEMORY"],
+  "explanation": "The question asks for Barbara's current job title. This memory mentions an older title and is dominated by mem_19 with a later timestamp."
+}

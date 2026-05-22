@@ -1,0 +1,2 @@
+主方法：query-local score，不持久化。
+附录消融：sidecar reliability cache，不写入 memory store。

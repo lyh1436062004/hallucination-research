@@ -1,0 +1,9 @@
+M = R(q, S)
+
+A = C(q, M)
+
+M+ = {mi | ai = allow}
+M- = {mi | ai = block}
+Mc = {mi | ai = counterevidence}
+
+y = LLM(q, BuildContext(M+, Mc))

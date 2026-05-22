@@ -1,0 +1,1 @@
+A2 does not silently delete all filtered content. It emits an auditable context package containing admitted memories, counterevidence memories, and reason codes. The answer model is instructed to use only admitted memories and to correct false premises when counterevidence is present.

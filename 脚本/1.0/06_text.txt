@@ -1,0 +1,10 @@
+1. slot：问题问的是哪类记忆
+   job_title / preference / health / relationship / location / schedule / event / unknown
+
+2. temporal intent：是否问当前状态
+   now / current / latest / recently / after / still / changed
+
+3. polarity：问题里是否带有正负前提
+   likes vs dislikes
+   improved vs worsened
+   supports vs opposes

@@ -1,0 +1,3 @@
+1. 按 HaluMem 顺序把 session 喂给 memory backend；
+2. 在每个 QA task 上 retrieve top-20；
+3. raw baseline 或 A2-filtered context 二选一生成答案。

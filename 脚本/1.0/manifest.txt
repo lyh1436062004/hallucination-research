@@ -1,0 +1,53 @@
+source=D:\Obsidian\cangku\cang1\学术研究\幻觉\1.0\方法论细化.md
+encoding=utf-8-sig
+blocks=49
+
+01	text	14 lines	D:\幻觉\脚本\1.0\01_text.txt
+02	text	13 lines	D:\幻觉\脚本\1.0\02_text.txt
+03	python	11 lines	D:\幻觉\脚本\1.0\03_python.py
+04	text	5 lines	D:\幻觉\脚本\1.0\04_text.txt
+05	text	8 lines	D:\幻觉\脚本\1.0\05_text.txt
+06	text	10 lines	D:\幻觉\脚本\1.0\06_text.txt
+07	text	7 lines	D:\幻觉\脚本\1.0\07_text.txt
+08	text	6 lines	D:\幻觉\脚本\1.0\08_text.txt
+09	json	7 lines	D:\幻觉\脚本\1.0\09_json.json
+10	text	1 lines	D:\幻觉\脚本\1.0\10_text.txt
+11	text	9 lines	D:\幻觉\脚本\1.0\11_text.txt
+12	text	5 lines	D:\幻觉\脚本\1.0\12_text.txt
+13	text	4 lines	D:\幻觉\脚本\1.0\13_text.txt
+14	text	9 lines	D:\幻觉\脚本\1.0\14_text.txt
+15	text	3 lines	D:\幻觉\脚本\1.0\15_text.txt
+16	python	53 lines	D:\幻觉\脚本\1.0\a2\schemas.py
+17	python	370 lines	D:\幻觉\脚本\1.0\a2\controller.py
+18	text	5 lines	D:\幻觉\脚本\1.0\18_text.txt
+19	python	57 lines	D:\幻觉\脚本\1.0\a2\context_builder.py
+20	python	2 lines	D:\幻觉\脚本\1.0\20_python.py
+21	python	29 lines	D:\幻觉\脚本\1.0\21_python.py
+22	python	3 lines	D:\幻觉\脚本\1.0\22_python.py
+23	text	17 lines	D:\幻觉\脚本\1.0\23_text.txt
+24	text	1 lines	D:\幻觉\脚本\1.0\24_text.txt
+25	text	2 lines	D:\幻觉\脚本\1.0\25_text.txt
+26	text	3 lines	D:\幻觉\脚本\1.0\26_text.txt
+27	text	7 lines	D:\幻觉\脚本\1.0\27_text.txt
+28	text	7 lines	D:\幻觉\脚本\1.0\28_text.txt
+29	text	3 lines	D:\幻觉\脚本\1.0\29_text.txt
+30	text	21 lines	D:\幻觉\脚本\1.0\30_text.txt
+31	python	153 lines	D:\幻觉\脚本\1.0\a2\eval_halumem.py
+32	text	3 lines	D:\幻觉\脚本\1.0\32_text.txt
+33	text	12 lines	D:\幻觉\脚本\1.0\33_text.txt
+34	text	1 lines	D:\幻觉\脚本\1.0\34_text.txt
+35	text	3 lines	D:\幻觉\脚本\1.0\35_text.txt
+36	text	1 lines	D:\幻觉\脚本\1.0\36_text.txt
+37	text	2 lines	D:\幻觉\脚本\1.0\37_text.txt
+38	text	1 lines	D:\幻觉\脚本\1.0\38_text.txt
+39	text	7 lines	D:\幻觉\脚本\1.0\39_text.txt
+40	python	2 lines	D:\幻觉\脚本\1.0\40_python.py
+41	python	2 lines	D:\幻觉\脚本\1.0\41_python.py
+42	text	1 lines	D:\幻觉\脚本\1.0\42_text.txt
+43	text	9 lines	D:\幻觉\脚本\1.0\43_text.txt
+44	text	1 lines	D:\幻觉\脚本\1.0\44_text.txt
+45	text	12 lines	D:\幻觉\脚本\1.0\45_text.txt
+46	text	1 lines	D:\幻觉\脚本\1.0\46_text.txt
+47	text	1 lines	D:\幻觉\脚本\1.0\47_text.txt
+48	text	9 lines	D:\幻觉\脚本\1.0\48_text.txt
+49	text	7 lines	D:\幻觉\脚本\1.0\49_text.txt

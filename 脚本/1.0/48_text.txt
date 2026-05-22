@@ -1,0 +1,9 @@
+1. 在一个 memory backend 后面插入 A2。
+2. 对 HaluMem-Medium 跑完 QA。
+3. 保存每个问题的 raw retrieved memories、A2 decisions、filtered context、final answer。
+4. 出主表：Raw-RAG vs TopK-small vs Relevance-only vs A2-V0。
+5. 出子集表：Memory Conflict / Dynamic Update / Memory Boundary。
+6. 展示 3 个 case study：
+   - A2 block stale memory；
+   - A2 mark counterevidence；
+   - A2 abstain when no admissible memory.

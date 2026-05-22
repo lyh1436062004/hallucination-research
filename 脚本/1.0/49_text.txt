@@ -1,0 +1,7 @@
+同一个 store；
+同一个 retriever；
+同一个 top-20；
+同一个 answer LLM；
+只多了 A2 这一层；
+幻觉率下降；
+trace 能解释为什么下降。

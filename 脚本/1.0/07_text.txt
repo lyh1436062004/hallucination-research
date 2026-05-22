@@ -1,0 +1,7 @@
+admission_score =
+    0.40 * lexical_relevance
+  + 0.25 * slot_match
+  + 0.15 * entity_or_key_overlap
+  + 0.10 * retriever_rank_score
+  + 0.10 * freshness_score
+  - penalties

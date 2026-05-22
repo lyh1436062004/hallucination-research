@@ -1,0 +1,8 @@
+question = "What is Barbara's job title now?"
+
+query_profile = {
+    "tokens": ["barbara", "job", "title", "now"],
+    "slots": ["job_title"],
+    "requires_current": true,
+    "polarity": neutral
+}

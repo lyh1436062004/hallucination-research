@@ -1,0 +1,6 @@
+lexical_relevance: 问题关键词有多少被 memory 覆盖
+slot_match: 问的是 job_title，memory 是否也像 job_title
+entity_or_key_overlap: Barbara / friend / health / project 等关键词是否重合
+retriever_rank_score: 原 retriever 排名越靠前越高
+freshness_score: timestamp 越新越高，尤其 current/now 问题
+penalties: 空文本、过短、低相关、旧记忆被新记忆支配、内部冲突

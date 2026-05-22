@@ -1,0 +1,1 @@
+We evaluate on HaluMem by inserting A2 between the existing Retrieve Memory API and the answer-generation model. The memory backend, retriever top-k, answer model, and decoding configuration are kept unchanged. We compare Raw-RAG, TopK-small, Relevance-only, and A2-V0, and report QA Accuracy, QA Hallucination, QA Omission, and controller-level admission diagnostics.

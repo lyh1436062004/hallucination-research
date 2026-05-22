@@ -1,0 +1,7 @@
+Question Type             Raw Hallu   A2 Hallu   Δ Hallu   Raw Acc   A2 Acc
+Memory Conflict
+Dynamic Update
+Memory Boundary
+Basic Fact Recall
+Multi-hop Inference
+Generalization

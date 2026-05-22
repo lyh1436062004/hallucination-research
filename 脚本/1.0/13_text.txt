@@ -1,0 +1,4 @@
+Use only ADMISSIBLE_MEMORY and COUNTEREVIDENCE.
+If no admissible memory is provided, say that the memory is insufficient.
+If COUNTEREVIDENCE contradicts the question premise, correct the premise before answering.
+Do not use BLOCKED memories.

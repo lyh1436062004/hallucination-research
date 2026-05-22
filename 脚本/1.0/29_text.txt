@@ -1,0 +1,3 @@
+Memory Conflict: 反证标注有用
+Dynamic Update: newer memory dominates stale memory
+Memory Boundary: no admitted memory → abstain，减少乱答

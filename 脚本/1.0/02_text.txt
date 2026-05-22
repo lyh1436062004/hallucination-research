@@ -1,0 +1,13 @@
+A2 does not:
+1. change the memory store;
+2. change the retriever;
+3. write back to memory;
+4. use gold labels during inference;
+5. perform additional retrieval.
+
+A2 only:
+1. reads the query;
+2. reads the retrieved memory list;
+3. emits admission decisions;
+4. constructs a filtered / annotated reasoning context;
+5. logs explanations for evaluation.

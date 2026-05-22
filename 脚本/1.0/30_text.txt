@@ -1,0 +1,21 @@
+Admission Rate
+  被允许进入上下文的 memory 比例。
+
+Block Rate
+  被阻断的 memory 比例。
+
+Counterevidence Rate
+  被标注为反证的 memory 比例。
+
+Avg Context Tokens
+  平均注入 tokens 数。
+
+Gold Evidence Recall
+  gold supporting memories 中有多少仍被 A2 保留。
+  只在 evaluation 用，不在 inference 用。
+
+False Block Rate
+  gold supporting memory 被误 block 的比例。
+
+Stale Block Rate
+  被 temporal dominance 阻断的旧记忆比例。

@@ -1,0 +1,5 @@
+1. 逐条 memory admission；
+2. rule trace 可解释；
+3. current/latest 问题上阻断旧记忆；
+4. conflict 问题上保留反证；
+5. 没有合格证据时触发 abstention。

@@ -1,0 +1,7 @@
+Dataset: HaluMem-Medium
+
+System              QA Acc ↑   QA Hallu ↓   QA Omit ↓   Tokens ↓
+Raw-RAG
+TopK-small
+Relevance-only
+A2-V0

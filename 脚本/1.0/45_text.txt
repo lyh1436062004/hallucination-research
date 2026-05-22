@@ -1,0 +1,12 @@
+A2-V0 uses five interpretable features:
+1. query-memory lexical coverage;
+2. slot match;
+3. entity/key overlap;
+4. retriever-rank prior;
+5. temporal freshness.
+
+It then applies deterministic risk rules:
+1. low relevance blocking;
+2. stale-memory blocking for current-state queries;
+3. counterevidence marking for query-premise conflicts;
+4. insufficient-memory abstention.

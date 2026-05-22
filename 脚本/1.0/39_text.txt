@@ -1,0 +1,7 @@
+memory-memory contradiction
+  两条 retrieved memories 互相矛盾。
+  处理：保留更新、更具体、更相关的一条，block 旧的。
+
+query-memory contradiction
+  memory 和问题前提矛盾。
+  处理：不要 block；标记为 counterevidence。

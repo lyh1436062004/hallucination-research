@@ -1,0 +1,1 @@
+A2 may maintain an external audit cache for analysis, but this cache is not part of the memory store and is not used in the main HaluMem results.

@@ -1,0 +1,14 @@
+User question q
+    ↓
+Existing memory retriever R(q)
+    ↓
+Retrieved memories M = {m1, m2, ..., mk}
+    ↓
+A2 Admission Controller
+    ├── allow: 可进入推理上下文
+    ├── block: 不允许进入推理上下文
+    └── counterevidence: 允许进入，但标记为“反证/纠错依据”
+    ↓
+Context Builder
+    ↓
+Answer LLM

@@ -1,0 +1,5 @@
+[ADMISSIBLE_MEMORY id=mem_19 time=2031-05-02 reason=slot_match,current]
+Barbara was promoted to Senior Researcher.
+
+[COUNTEREVIDENCE id=mem_21 time=2031-05-02 reason=contradicts_question_premise]
+Barbara's current job title is Senior Researcher, not Lead Research Scientist.
