@@ -1,0 +1,56 @@
+{
+  "add_response": {
+    "code": 0,
+    "data": {
+      "success": true,
+      "task_id": "bc9e14e8-b86a-4f83-a588-7e70f6991559",
+      "status": "running"
+    },
+    "message": "ok"
+  },
+  "search_response": {
+    "code": 0,
+    "data": {
+      "memory_detail_list": [
+        {
+          "id": "949f733d-ddbc-4999-a119-68ff11a27693",
+          "memory_key": "user: [08:50 PM on 23 May, 2026]: My favorite fruit is mango.",
+          "memory_value": "user: [08:50 PM on 23 May, 2026]: My favorite fruit is mango.\nassistant: [08:50 PM on 23 May, 2026]: Got it.\n",
+          "memory_type": "LongTermMemory",
+          "create_time": 1779540626997,
+          "conversation_id": "sample_conv",
+          "status": "activated",
+          "confidence": 0.99,
+          "tags": [
+            "mode:fast"
+          ],
+          "update_time": 1779540627030,
+          "relativity": 0.6822322
+        }
+      ],
+      "preference_detail_list": [],
+      "tool_memory_detail_list": [],
+      "skill_detail_list": [],
+      "preference_note": ""
+    },
+    "message": "ok"
+  },
+  "memory_detail_list_top3": [
+    {
+      "id": "949f733d-ddbc-4999-a119-68ff11a27693",
+      "memory_key": "user: [08:50 PM on 23 May, 2026]: My favorite fruit is mango.",
+      "memory_value": "user: [08:50 PM on 23 May, 2026]: My favorite fruit is mango.\nassistant: [08:50 PM on 23 May, 2026]: Got it.\n",
+      "memory_type": "LongTermMemory",
+      "create_time": 1779540626997,
+      "conversation_id": "sample_conv",
+      "status": "activated",
+      "confidence": 0.99,
+      "tags": [
+        "mode:fast"
+      ],
+      "update_time": 1779540627030,
+      "relativity": 0.6822322
+    }
+  ],
+  "preference_detail_list_top3": []
+}
