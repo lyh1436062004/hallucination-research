@@ -86,7 +86,66 @@ Takeaway:
 Residual errors are content-grounding errors, not format errors. V1 should add verifier or stronger evidence checks rather than more output formatting.
 ```
 
-## Optional Table 5: MemOS Cloud Smoke Sanity
+## Table 5: A2 Component Ablation on Memory Conflict
+
+Purpose:
+
+```text
+Identify which parts of A2-v0.4 explain the Memory Conflict result.
+```
+
+| variant | admission | labels | counterevidence_label | adaptive_policy | n | accuracy | hallucination_rate | omission_rate |
+|---|---|---|---|---|---:|---:|---:|---:|
+| raw | no | no | no | no | 60 | 36.67% | 1.67% | 61.67% |
+| topk | no | no | no | no | 60 | 48.33% | 3.33% | 48.33% |
+| A2 filtering-only | yes | no | no | no | 60 | 8.33% | 1.67% | 90.00% |
+| A2 no-labels | yes | no | no | partial | 60 | 23.33% | 1.67% | 75.00% |
+| A2 no-counterevidence-label | yes | partial | no | yes | 60 | 73.33% | 16.67% | 10.00% |
+| A2 no-adaptive-policy | yes | yes | yes | no | 60 | 41.67% | 3.33% | 55.00% |
+| A2 full | yes | yes | yes | yes | 60 | 71.67% | 15.00% | 13.33% |
+
+Takeaway:
+
+```text
+Filtering alone is insufficient. Removing all evidence labels heavily increases omission. Adaptive policy is the main omission reducer. The isolated counterevidence-label result is mixed: removing the label slightly raises accuracy here but also raises hallucination above full A2.
+```
+
+## Table 6: MemOS Cloud Controlled Online Dual-Context Evaluation
+
+Purpose:
+
+```text
+Report real MemOS Cloud insertion with single-search shared retrieval for raw/A2 comparison.
+```
+
+| question_type | n | raw accuracy | A2 accuracy | raw hallucination | A2 hallucination | raw omission | A2 omission |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| Dynamic Update | 3 | 0.00% | 0.00% | 0.00% | 0.00% | 100.00% | 100.00% |
+| Memory Boundary | 47 | 97.87% | 97.87% | 2.13% | 2.13% | 0.00% | 0.00% |
+| Memory Conflict | 50 | 60.00% | 60.00% | 4.00% | 2.00% | 36.00% | 38.00% |
+
+Paired Memory Conflict result:
+
+| paired_outcome | n |
+|---|---:|
+| raw_correct_a2_correct | 27 |
+| raw_wrong_a2_correct | 3 |
+| raw_correct_a2_wrong | 3 |
+| both_wrong | 17 |
+
+Takeaway:
+
+```text
+This run verifies online insertion and shared-retrieval dual-context evaluation on MemOS Cloud. It does not show a stable accuracy gain over raw in the 100-QA sample. A2 slightly reduces hallucination in Memory Conflict but slightly increases omission. The result is used as external backend validation, not as the primary controlled benchmark.
+```
+
+Chinese interpretation:
+
+```text
+该在线结果说明 A2 能插进真实 MemOS 检索后，并能在同一次 retrieval 上与 raw 做公平对比；但 100-QA 结果是中性的，不支持把 MemOS online 作为主效果证据。
+```
+
+## Appendix Table A1: MemOS Cloud Smoke Sanity
 
 Purpose:
 

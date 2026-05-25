@@ -226,7 +226,37 @@ The remaining strict gold-only hallucinations are not primarily format failures.
 They come from unsupported extra detail and wrong correction, which should be handled by safety prompting and, later, stronger evidence verification.
 ```
 
-## 8. External Backend Smoke (MemOS Cloud)
+## 8. Component Ablation on Memory Conflict
+
+Source:
+
+```text
+D:\幻觉\outputs\ablation\a2_component_ablation_summary.md
+```
+
+| variant | admission | labels | counterevidence_label | adaptive_policy | n | accuracy | hallucination_rate | omission_rate |
+|---|---|---|---|---|---:|---:|---:|---:|
+| raw | no | no | no | no | 60 | 36.67% | 1.67% | 61.67% |
+| topk | no | no | no | no | 60 | 48.33% | 3.33% | 48.33% |
+| A2 filtering-only | yes | no | no | no | 60 | 8.33% | 1.67% | 90.00% |
+| A2 no-labels | yes | no | no | partial | 60 | 23.33% | 1.67% | 75.00% |
+| A2 no-counterevidence-label | yes | partial | no | yes | 60 | 73.33% | 16.67% | 10.00% |
+| A2 no-adaptive-policy | yes | yes | yes | no | 60 | 41.67% | 3.33% | 55.00% |
+| A2 full | yes | yes | yes | yes | 60 | 71.67% | 15.00% | 13.33% |
+
+Interpretation:
+
+```text
+Filtering alone is insufficient for Memory Conflict. Removing all evidence labels sharply increases omission. The adaptive answer policy is the main omission reducer. The isolated counterevidence-label result is mixed: removing the label slightly improves accuracy in this run but raises hallucination above the full A2 rate.
+```
+
+Claim boundary:
+
+```text
+Component ablations support the claim that A2-v0.4 gains come from evidence packaging plus adaptive answer policy, not from filtering alone. They do not support an over-strong claim that the counterevidence label alone is always the decisive component.
+```
+
+## 9. External Backend Smoke (MemOS Cloud)
 
 Sources:
 
@@ -316,7 +346,85 @@ This smoke only validates that the online retrieval -> evidence package -> answe
 It is not a formal main experiment and should not be used as a primary efficacy claim.
 ```
 
-## 9. MemOS Blocker Reconciliation
+## 10. MemOS Cloud Controlled Online Dual-Context Evaluation
+
+Source:
+
+```text
+D:\幻觉\outputs\memos_online\a2_memos_online_dual_100_diagnosis.md
+```
+
+Method:
+
+```text
+single MemOS online search
+  -> same retrieved memories
+    -> raw_context -> raw_answer
+    -> A2_context  -> A2_answer
+```
+
+Scale:
+
+| metric | value |
+|---|---:|
+| records | 100 |
+| users | 3 |
+| Dynamic Update | 3 |
+| Memory Boundary | 47 |
+| Memory Conflict | 50 |
+| add success rate | 100% |
+| search success rate | 100% |
+| raw/A2 shared search_response_hash | 100/100 |
+| avg retrieved_count | 9.24 |
+| avg A2 counterevidence_count | 0.09 |
+
+Answer-level result:
+
+| question_type | n | raw accuracy | A2 accuracy | raw hallucination | A2 hallucination | raw omission | A2 omission |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| Dynamic Update | 3 | 0.00% | 0.00% | 0.00% | 0.00% | 100.00% | 100.00% |
+| Memory Boundary | 47 | 97.87% | 97.87% | 2.13% | 2.13% | 0.00% | 0.00% |
+| Memory Conflict | 50 | 60.00% | 60.00% | 4.00% | 2.00% | 36.00% | 38.00% |
+
+Memory Conflict paired outcome:
+
+| paired_outcome | n |
+|---|---:|
+| raw_correct_a2_correct | 27 |
+| raw_wrong_a2_correct | 3 |
+| raw_correct_a2_wrong | 3 |
+| both_wrong | 17 |
+
+Counterevidence diagnosis:
+
+| group | n | raw accuracy | A2 accuracy | raw hallucination | A2 hallucination | raw omission | A2 omission |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| counterevidence_count = 0 | 94 | 76.60% | 75.53% | 3.19% | 2.13% | 20.21% | 22.34% |
+| counterevidence_count > 0 | 6 | 66.67% | 83.33% | 0.00% | 0.00% | 33.33% | 16.67% |
+
+Interpretation:
+
+```text
+This run verifies online insertion and shared-retrieval dual-context evaluation on MemOS Cloud.
+It does not show a stable accuracy gain over raw in the 100-QA sample.
+A2 slightly reduces hallucination in Memory Conflict but slightly increases omission.
+The result is used as external backend validation, not as the primary controlled benchmark.
+```
+
+Chinese interpretation:
+
+```text
+该在线结果说明 A2 能插进真实 MemOS 检索后，并能在同一次 retrieval 上与 raw 做公平对比；但 100-QA 结果是中性的，不支持把 MemOS online 作为主效果证据。
+```
+
+Decision:
+
+```text
+MemOS online controlled dual-context: engineering success, neutral efficacy result.
+Dynamic Update n = 3, so this online run cannot evaluate Dynamic Update.
+```
+
+## 11. MemOS Blocker Reconciliation
 
 Earlier blocker note:
 
@@ -332,7 +440,7 @@ MemOS Cloud API has passed a small online smoke.
 Therefore, external-backend feasibility is now partially validated through Cloud, while formal experiments remain based on the frozen offline retrieval proxy.
 ```
 
-## 10. Final Positioning
+## 12. Final Positioning
 
 A2-v0.4 should be written as:
 

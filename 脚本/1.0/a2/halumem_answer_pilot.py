@@ -324,6 +324,10 @@ def main() -> None:
             "a2": Path(args.a2),
         }
     modes = [mode.strip() for mode in args.modes.split(",") if mode.strip()]
+    if args.inputs_dir:
+        for mode in modes:
+            if mode not in inputs:
+                inputs[mode] = input_path_for_mode(Path(args.inputs_dir), mode)
     type_limits = parse_type_limits(args.question_type_limits, args.limit_per_type)
     output = Path(args.output)
     output.parent.mkdir(parents=True, exist_ok=True)
