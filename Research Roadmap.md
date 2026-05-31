@@ -1,350 +1,505 @@
 # A2 研究路线图
 
-_项目：智能体记忆幻觉中的 post-retrieval usage control；更新时间：2026-05-21。_
+_项目：检索后记忆准入与错误前提纠正；当前版本：A2-v0.4；更新日期：2026-05-28。_
 
 ---
 
-## 研究定位
+## 0. 当前阶段总览
 
-本项目当前从泛化的“智能体幻觉”收敛到一个更窄、更可实验验证的方向：在不改动 memory store 和 retriever 的前提下，给已检索出的记忆条目加一层使用前控制器，判断它们是否允许进入推理上下文。
+项目已经从早期的“智能体幻觉泛研究”收敛为一个明确方向：
 
-核心命题是：
+> **在不改动记忆库和检索器的前提下，对已检索记忆进行使用前准入控制，并通过反证标注缓解记忆冲突 / 错误前提型问答中的幻觉和遗漏。**
 
-> 存在一个可单独建模的记忆幻觉子集：问题不在于“没有检索到”，而在于 retrieved memory 在进入 reasoning 前缺少 admissibility control。A2 关注的正是这个 retrieved memory 到 reasoning context 的交接层。
+A2-v0.4 已完成：
 
-关键区分：
+- 检索后记忆准入控制器；
+- 三类准入动作：允许、阻断、反证；
+- 证据包构建；
+- 自适应回答策略；
+- HaluMem 留出集验证；
+- MMA-on-HaluMem 对比；
+- MemOS Cloud 冒烟测试；
+- 方法论、实验计划和结果表格初稿。
 
-| 概念 | 含义 | A2 如何使用 |
+当前不再处于“是否值得做”的阶段，而是进入：
+
+```text
+结果封版 → 论文初稿 → 针对性补实验或 V1 设计
+```
+
+---
+
+## 1. 当前研究定位
+
+### 1.1 核心命题
+
+A2 的核心命题是：
+
+> 记忆问答中的一部分幻觉并不来自检索失败，而来自 retrieved memory 在进入推理上下文之前缺少使用资格控制。
+
+A2 处理的是：
+
+```text
+检索后、推理前
+```
+
+而不是：
+
+```text
+记忆写入阶段
+记忆库结构设计
+检索器召回策略
+大模型参数训练
+```
+
+### 1.2 与相关概念的区分
+
+| 概念 | 中文含义 | A2 的定位 |
 |---|---|---|
-| `relevance` | 记忆与当前问题是否语义相关 | 由原 retriever 负责，不作为 A2 主要贡献 |
-| `reliability` | 记忆内容本身是否可信 | 可作为判断信号，但不是唯一目标 |
-| `admissibility` | 这条记忆在当前任务中能不能被当作推理前提 | A2 的核心控制对象 |
-| `usage control` | 对 retrieved memory 的 accept / downweight / quarantine 等动作 | A2 的方法输出 |
+| 相关性 | 记忆是否语义上像当前问题 | 由检索器主要负责 |
+| 可靠性 | 记忆本身是否可信 | 可作为信号，但不是 A2 的唯一目标 |
+| 可采纳性 | 记忆在当前问题中能否作为推理证据 | A2 的核心对象 |
+| 反证 | 与问题前提冲突但可用于纠错的记忆 | A2 的关键创新点 |
+| 使用控制 | 控制记忆是否进入推理上下文 | A2 的直接输出 |
 
 ---
 
-## 总体路线
+## 2. 总体路线状态
 
 ```mermaid
 flowchart LR
-    accTitle: A2 Research Route
-    accDescr: This diagram shows the project route from literature mapping to benchmark selection, method design, implementation, experiments, and paper writing.
+    literature[文献排雷] --> method[方法定稿]
+    method --> implementation[A2-v0.4 实现]
+    implementation --> eval[HaluMem 留出集评测]
+    eval --> mma[MMA 对比]
+    mma --> memos[MemOS Cloud 冒烟]
+    memos --> writing[论文初稿]
+    writing --> v1[V1 设计]
 
-    literature["文献与近邻排雷"] --> benchmark["数据集与 baseline 决策"]
-    benchmark --> method["A2 方法定稿"]
-    method --> implementation["HaluMem 插件实现"]
-    implementation --> experiments["实验与消融"]
-    experiments --> writing["论文写作与投稿"]
+    classDef done fill:#dcfce7,stroke:#16a34a,color:#14532d
+    classDef active fill:#dbeafe,stroke:#2563eb,color:#1e3a5f
+    classDef pending fill:#fef9c3,stroke:#ca8a04,color:#713f12
 
-    literature --> risk_map["威胁地图"]
-    risk_map --> method
-
-    classDef done fill:#dcfce7,stroke:#16a34a,stroke-width:2px,color:#14532d
-    classDef active fill:#dbeafe,stroke:#2563eb,stroke-width:2px,color:#1e3a5f
-    classDef pending fill:#fef9c3,stroke:#ca8a04,stroke-width:2px,color:#713f12
-
-    class literature,risk_map done
-    class benchmark,method,implementation active
-    class experiments,writing pending
+    class literature,method,implementation,eval,mma,memos done
+    class writing active
+    class v1 pending
 ```
 
-当前判断：文献排雷基本完成，立题没有被近邻工作击穿；现在应从“继续读更多”转向“把 HaluMem 实验跑通”。
+当前结论：
+
+- 文献排雷已完成；
+- 方法封版已完成；
+- HaluMem 主实验已完成；
+- MMA 对比已完成；
+- MemOS Cloud 冒烟已完成；
+- 下一步应优先写论文初稿。
 
 ---
 
-## 阶段 1：文献地图与近邻排雷
+## 3. 阶段一：文献地图与近邻排雷
 
-状态：基本完成。
+状态：已完成。
 
-目标：
+### 目标
 
-- 明确 A2 与现有 memory / agent hallucination 工作的边界
-- 找出必须正面对比的 baseline
-- 避免把别人已经做过的方向重新包装
-- 形成 related work 的分组逻辑
+- 明确 A2 与已有长期记忆系统的边界；
+- 找出最危险近邻；
+- 决定必须正面对比的基线；
+- 避免把已有方法重新包装。
 
-已完成内容：
+### 当前判断
 
-| 类别 | 代表工作 | 对 A2 的判断 |
+| 类别 | 代表方法 | 与 A2 的关系 |
 |---|---|---|
-| 写入端控制 | A-MAC、Memory-R1、LightMem | 解决“存什么 / 怎么存”，与 A2 的“检索后怎么用”错开 |
-| 检索时控制 | MemR3、Multi-Layered Memory、MAGMA | 控制“是否继续检索 / 从哪层检索 / 怎么遍历图”，不是 per-memory usage control |
-| post-retrieval reliability | MMA | 最危险近邻，必须正面对比 |
-| 结构化记忆系统 | MIRIX、G-Memory、AUGUSTUS、HiAgent、ACE | 可作宿主或背景，但大多不做幻觉专项评测 |
-| latent / parametric memory | MemGen、MemVerse | 与 A2 的外部可读 memory 层级不同 |
-| 综述 | Memory in the Age of AI Agents、Mitigating Hallucination Survey | 可支撑 post-retrieval 位置重要，但没有覆盖 A2 的 admissibility 空白 |
+| 写入端记忆控制 | Memory-R1、LightMem 等 | 关注“存什么 / 怎么写”，与 A2 的“检索后怎么用”错开 |
+| 检索时控制 | MemR3、MAGMA 等 | 关注检索路径或证据是否足够，不直接做每条记忆的使用资格控制 |
+| 可靠性重排 | MMA | 最危险近邻，已完成正面对比 |
+| 结构化记忆系统 | MIRIX、A-MEM、Zep、MemOS、Supermemory | 可作为宿主或背景，不是 A2 的直接替代 |
+| 上下文工程 | ACE、Agent Harness Engineering | 支撑 A2 的系统层定位 |
+| 幻觉缓解综述 | RAG / 推理 / 智能体幻觉综述 | 支撑“检索增强并不自动消除幻觉”的动机 |
 
-交付物：
+### 当前结论
 
-- `GitHub论文总结.xlsx`：309 条论文/方法清单，6 个 sheet
-- 近邻威胁地图：MMA 最高，Memory-R1 在 LoCoMo 上必须作为 baseline，其他多为互补或背景
-- 引用话术：围绕“承认贡献、限定范围、指出正交空白、说明可组合性”
+MMA 是当前最重要近邻。对比结果支持：
 
-后续只保留两类阅读：
-
-- 为实验直接服务的 baseline 论文
-- 写作中必须引用的 related work
+> MMA 的可靠性重排不足以处理 HaluMem 的错误前提纠正；A2 的反证标注更适合记忆冲突场景。
 
 ---
 
-## 阶段 2：数据集与 benchmark 决策
+## 4. 阶段二：数据集与评测决策
 
-状态：进行中，主路线已定。
+状态：主实验完成，扩展实验暂缓。
 
-核心选择：
+### 已采用数据集
 
-| 数据集 | 角色 | 原因 | 工程风险 |
-|---|---|---|---|
-| HaluMem | 主实验 | `memory_source="interference"` 可直接作为幻觉 GT；Memory Conflict / Dynamic Update 与 A2 高度匹配 | 低 |
-| LoCoMo 原版 | 扩展实验 / 泛化验证 | 有长期对话、多跳、时序、对抗问题；与 Memory-R1、MemR3、MIRIX 等重叠 | 中 |
-| LoCoMo-Plus | 可选文本扩展 | Cognitive 类问题可测试语义断连记忆，但不是多模态 | 低 |
-| Mem-Gallery | camera-ready 加分项 | 多模态故事强，结构失败案例丰富 | 高 |
-| WebArena / ALFWorld / SWE-bench / AgentBench / OSWorld | 暂不作为主线 | 更偏泛 agent 轨迹，不直接提供 memory hallucination GT | 中到高 |
+| 数据集 | 角色 | 当前状态 |
+|---|---|---|
+| HaluMem-Medium | 主实验 | 已完成开发集、留出集和 MMA 对比 |
+| MemOS Cloud + HaluMem | 外部后端冒烟 | 已完成 1 用户 / 20 问题 dual-context smoke |
 
-当前决策：
+### 暂缓数据集
 
-- 第一篇论文以 HaluMem 为主，不把 WebArena / OSWorld 这类泛 benchmark 作为主战场
-- LoCoMo 用于证明 A2 不只吃 HaluMem 标签红利
-- Mem-Gallery 暂不作为 6 月底前主实验，避免被环境和多模态标注拖住
+| 数据集 | 暂缓原因 |
+|---|---|
+| LoCoMo | 可作为后续泛化验证，但不是 v0.4 主线 |
+| LoCoMo-Plus | 当前优先级低于论文初稿 |
+| Mem-Gallery | 多模态工程成本高，留给后续版本 |
+| WebArena / OSWorld / AgentBench | 更偏泛智能体轨迹，不直接服务当前记忆准入命题 |
 
-交付物：
+### 当前实验焦点
 
-- HaluMem 数据字段核查
-- Memory Conflict / Dynamic Update 子集抽取脚本
-- LoCoMo 是否纳入首版的决策记录
+HaluMem 中重点分析三类问题：
+
+| 问题类型 | 当前定位 |
+|---|---|
+| 记忆冲突 | 主结论场景 |
+| 动态更新 | 次要结果和失败分析 |
+| 记忆边界 | 检查 A2 是否造成严重退化 |
 
 ---
 
-## 阶段 3：A2 方法定稿
+## 5. 阶段三：A2-v0.4 方法封版
 
-状态：进行中，v0.1 草案已形成。
+状态：已完成。
 
-H1 采用弱化版：
+### 5.1 方法公式
 
-> 在特定记忆冲突与动态更新场景中，memory hallucination 并不完全来自 retrieval miss，而是来自 retrieved memory 的使用许可缺失。A2 目标是建模并控制这一子集，而不是宣称所有长期记忆错误都由 utilization 主导。
+A2 当前形式可写为：
 
-第一版方法先做三步：
-
-1. Evidence Check：利用 HaluMem 字段识别记忆来源、干扰记忆、更新链和可验证证据
-2. Conflict Detection：用规则和轻量 embedding 检查 retrieved memories 之间的显式冲突
-3. Usage Gating：按状态决定是否注入 context
-
-MCU 状态机：
-
-```mermaid
-stateDiagram-v2
-    accTitle: MCU Status Machine
-    accDescr: The state machine maps each retrieved memory item into active, conflicted, deprecated, or unverifiable status before usage gating.
-
-    [*] --> active: 默认检索命中
-    active --> conflicted: 与干扰记忆或同批记忆冲突
-    active --> deprecated: 被更新链标记为旧版本
-    active --> unverifiable: 缺少证据链接
-    conflicted --> quarantine
-    deprecated --> quarantine
-    unverifiable --> downweight
-    active --> accept
+```text
+M = R(q, S)
+A = C(q, M)
+E = BuildEvidencePackage(M, A)
+p = SelectAnswerPolicy(q, A)
+y = LLM(q, E, p)
 ```
 
-第一版动作：
+其中：
 
-| 动作 | 触发条件 | 处理方式 |
-|---|---|---|
-| `accept` | `status = active` | 正常注入 context |
-| `downweight` | `status = unverifiable` | 低权重注入，并带不确定标签 |
-| `quarantine` | `status = conflicted / deprecated` | 不注入推理上下文 |
+- `S`：固定记忆库；
+- `R`：固定检索器；
+- `M`：已检索记忆；
+- `C`：A2 准入控制器；
+- `A`：每条记忆的准入动作；
+- `E`：证据包；
+- `p`：回答策略；
+- `y`：最终回答。
 
-暂缓内容：
+A2 只引入 `C`、`E` 和 `p`，不改 `S` 和 `R`。
 
-- `escalate` 和 `abstain` 放到 discussion 或 v2
-- 不做 PyTorch 训练
-- 不改 memory store 和 retriever
-- 不把多模态作为第一版核心贡献
+### 5.2 内部机制
+
+A2-v0.4 包含五个模块：
+
+| 模块 | 功能 |
+|---|---|
+| 记忆标准化 | 统一不同后端返回的记忆格式 |
+| 问题画像 | 抽取槽位、当前性、是否是是非问句、是否可能包含错误前提 |
+| 准入判定 | 允许、阻断、反证三类动作 |
+| 证据包构建 | 生成可采纳记忆、反证记忆和阻断日志 |
+| 自适应回答策略 | 根据证据状态选择普通问答、纠错回答或不知道 |
+
+### 5.3 准入规则
+
+已实现规则包括：
+
+- 低相关阻断；
+- 槽位不匹配惩罚；
+- 时间支配；
+- 更新链支配；
+- 轻量矛盾检测；
+- 问题前提矛盾检测；
+- 槽位值合并；
+- 答案值保护；
+- 每个槽位保留一条高价值证据；
+- 上下文预算控制。
+
+### 5.4 当前方法边界
+
+A2-v0.4 不是：
+
+- 记忆真伪判定器；
+- 通用动态更新求解器；
+- 新检索器；
+- 记忆写入策略；
+- 大模型训练方法。
+
+A2-v0.4 是：
+
+- 检索后证据准入控制器；
+- 反证标注器；
+- 上下文使用策略门控器；
+- 可解释审计模块。
 
 ---
 
-## 阶段 4：实现与评估框架
+## 6. 阶段四：HaluMem 实验结果
 
-状态：即将开始。
+状态：已完成。
 
-主实现位置：
+### 6.1 主结果
 
-- 仓库：`D:\幻觉\github\HaluMem\`
-- 插入点：`eval_memos.py` 中 `search_memory()` 返回 memories 后、拼接 `context` 前
-- 预计工程量：100-200 行 Python
+A2-v0.4 在记忆冲突上达到预设目标，并在 MMA 对比中显示明显优势。
 
-最小 pipeline：
+最新 MMA 对比口径中：
 
-```mermaid
-sequenceDiagram
-    accTitle: A2 Evaluation Pipeline
-    accDescr: The sequence shows how A2 wraps the existing HaluMem retrieval pipeline without changing the store or retriever.
+| 方法 | 记忆冲突准确率 | 幻觉率 | 遗漏率 |
+|---|---:|---:|---:|
+| MMA-ST | 43.33% | 5.00% | 51.67% |
+| MMA-TRI | 36.67% | 3.33% | 60.00% |
+| A2 adaptive | 70.00% | 15.00% | 15.00% |
 
-    participant query as 用户问题
-    participant retriever as 原始检索器
-    participant a2 as A2 控制器
-    participant context as 推理上下文
-    participant judge as 评测器
+解释：
 
-    query->>retriever: search_memory(query)
-    retriever-->>a2: retrieved memories
-    a2->>a2: evidence check
-    a2->>a2: conflict detection
-    a2->>context: accept / downweight / quarantine
-    context->>judge: 生成答案并评测
-    judge-->>a2: 幻觉率 / 采纳率 / 拒答率
+- MMA 更保守，遗漏高；
+- A2 更主动纠错，准确率高，但有一定幻觉风险；
+- A2 的优势主要来自反证标注和自适应回答策略。
+
+### 6.2 动态更新结果
+
+动态更新不是主结论。
+
+当前观察：
+
+- A2 可减少部分干扰记忆；
+- A2 可改善部分答案覆盖；
+- 但 A2 仍可能误阻断答案记忆；
+- 多记忆当前状态综合仍不足。
+
+写法建议：
+
+> 动态更新是 A2-v0.4 的次要结果和失败分析，不作为方法主 claim。
+
+### 6.3 记忆边界结果
+
+记忆边界用于检查 A2 是否造成严重退化。
+
+当前观察：
+
+- MMA-ST 在记忆边界上较强；
+- A2 adaptive 没有明显破坏边界类问题；
+- 该部分可作为安全性 / 不严重退化分析。
+
+---
+
+## 7. 阶段五：MMA 对比
+
+状态：已完成。
+
+### 7.1 对比动机
+
+MMA 是最危险近邻，因为它也关注记忆可靠性。为了证明 A2 不只是普通可靠性重排，需要在同一 HaluMem 输入上比较：
+
+- MMA-ST：来源 + 时间；
+- MMA-TRI：来源 + 时间 + 共识；
+- A2：准入 + 反证 + 自适应回答。
+
+### 7.2 适配方式
+
+由于 MMA 官方没有 HaluMem 入口，本项目采用固定 HaluMem raw retrieved memories 的方式：
+
+```text
+raw retrieved memories
+  ↓
+MMA 可靠性打分
+  ↓
+MMA context
+  ↓
+同一回答模型与同一裁判模型
 ```
 
-需要实现的文件或模块：
+正式比较不使用 HaluMem 的 `memory_source="interference"` 作为来源可信度，避免标签泄漏。
 
-| 模块 | 功能 | 第一版实现 |
-|---|---|---|
-| `a2_status.py` | 给每条 memory 打 `active / conflicted / deprecated / unverifiable` | 规则驱动 |
-| `a2_conflict.py` | 检测同批 retrieved memories 的显式冲突 | sentence-transformers + negation cues |
-| `a2_gate.py` | 根据 status 生成 context | 三动作策略 |
-| `eval_a2.py` | 跑 no-gate / MMA-like / A2 对比 | 复用 HaluMem 评测逻辑 |
-| `judge_adoption.py` | 计算 Soft Adoption Score | DeepSeek-v4 或 OpenAI-compatible judge |
+### 7.3 当前结论
 
-模型与 API 决策：
+MMA-ST 和 MMA-TRI 的结果说明：
 
-- GPT-4o-mini 已下架时，使用 DeepSeek-v4 的 OpenAI-compatible API
-- 本地只跑 embedding，不跑 vllm，不做 fine-tune
-- 若 DeepSeek judge 不稳定，保留 SiliconFlow / 其他兼容接口作为备份
+- 来源 + 时间重排对记忆边界有一定帮助；
+- 共识机制在 HaluMem 冲突场景中不一定有益；
+- 记忆冲突最需要的是反证识别，而不是多数相似记忆支持；
+- A2 在主任务记忆冲突上明显优于 MMA。
 
----
+### 7.4 后续可补
 
-## 阶段 5：实验设计
+可选补实验：
 
-状态：未开始，依赖阶段 4 跑通。
+- 为 MMA 增加可靠性提示策略；
+- 比较 MMA reliability prompt 与 A2 adaptive；
+- 将该实验作为附加稳健性分析。
 
-主对比：
-
-| 实验组 | 作用 |
-|---|---|
-| No gate | 原始 HaluMem baseline |
-| Relevance-only / retriever score | 证明相关性不等于可用性 |
-| MMA-like reliability baseline | 正面对比最危险近邻 |
-| A2 三动作版本 | 主方法 |
-| A2 without conflict detection | 消融 Step 2 |
-| A2 accept/quarantine only | 消融 downweight 是否必要 |
-
-主指标：
-
-| 指标 | 含义 |
-|---|---|
-| Hallucination rate | 最终答案是否被干扰记忆污染 |
-| Soft Adoption Score | 答案是否采纳了幻觉 memory，而不是只看文本相似度 |
-| Correctness / task score | 答案是否仍然正确，避免过度过滤 |
-| Quarantine precision | 被隔离的 memory 中有多少确实是干扰或旧版本 |
-| Context budget change | A2 是否显著减少上下文噪声 |
-| Refusal / abstention proxy | 第一版不实现 abstain，但记录 answer failure 或无法回答比例 |
-
-优先实验子集：
-
-1. HaluMem Memory Conflict
-2. HaluMem Dynamic Update
-3. LoCoMo Adversarial
-4. LoCoMo Temporal
-5. LoCoMo Multi-Hop
+该补实验不是当前论文初稿的阻塞项。
 
 ---
 
-## 阶段 6：论文写作
+## 8. 阶段六：MemOS Cloud 冒烟测试
 
-状态：未开始，但结构已清楚。
+状态：已完成。
 
-拟定论文故事：
+### 8.1 背景
 
-1. 现有长期记忆系统默认“检索到即可使用”
-2. 但 retrieved memory 的相关性、可靠性、当前可用性不是同一件事
-3. MMA 等方法关注 reliability，MemR3 等方法关注 evidence sufficiency，Memory-R1 等方法关注 write-side policy
-4. A2 专门处理 retrieved memory 到 reasoning context 的使用许可问题
-5. 在 HaluMem 的干扰记忆和动态更新场景中，A2 能减少幻觉传播，同时保持回答正确性
+早期 MemOS 本地服务不可用。后来通过 Cloud API 接入，完成适配。
 
-建议结构：
+### 8.2 已实现
 
-| 章节 | 要点 |
-|---|---|
-| Introduction | retrieval 不是终点，usage control 是缺失层 |
-| Related Work | 写入端、检索端、结构记忆、post-retrieval reliability、A2 空白 |
-| Problem Setup | 固定 store + 固定 retriever；定义 admissibility |
-| Method | MCU 状态机 + 三步流程 + 三动作门控 |
-| Experiments | HaluMem 主表，LoCoMo 泛化，MMA baseline |
-| Analysis | 子集分析、错误案例、Soft Adoption Score |
-| Limitations | 规则依赖、DeepSeek judge、未做多模态、未实现 escalate / abstain |
+- 适配 `/add/message`；
+- 适配 `/search/memory`；
+- 归一化 `memory_detail_list` 和 `preference_detail_list`；
+- 保存 Cloud API contract；
+- 同一次检索双路生成 raw context 和 A2 context；
+- 完成 1 用户 / 20 问题冒烟测试。
+
+### 8.3 当前定位
+
+MemOS Cloud 冒烟测试只证明：
+
+> A2 可以接入真实外部记忆后端，并在不改后端检索器和记忆库的情况下运行。
+
+它不证明：
+
+- A2 在 MemOS 全量上正式有效；
+- A2 在所有记忆后端都有效；
+- MemOS Cloud smoke 是主实验。
 
 ---
 
-## 时间规划
+## 9. 阶段七：论文写作
 
-_路线图从 2026-05-21 到 2026-06-30，目标是在 6 月底前形成可投稿初稿。_
+状态：当前最优先。
 
-```mermaid
-gantt
-    accTitle: A2 Research Timeline
-    accDescr: A six-week roadmap from method freeze through implementation, experiments, analysis, and paper drafting before the end of June 2026.
+### 9.1 当前写作主线
 
-    title A2 研究推进时间表
-    dateFormat YYYY-MM-DD
-    axisFormat %m/%d
+论文主线应固定为：
 
-    section 文献与决策
-        近邻排雷收口           :done, lit_close, 2026-05-19, 3d
-        HaluMem 字段核查        :active, data_check, 2026-05-21, 2d
-        方法 v0.1 定稿          :active, method_freeze, 2026-05-22, 2d
+> 用于错误前提型记忆幻觉缓解的检索后证据准入机制。
 
-    section 实现
-        A2 状态机与门控         :crit, gate_impl, 2026-05-24, 4d
-        HaluMem 评测接入        :crit, eval_impl, after gate_impl, 4d
-        DeepSeek judge 适配     :judge_impl, 2026-05-24, 3d
+不要写成：
 
-    section 实验
-        HaluMem 主实验          :crit, halumem_exp, after eval_impl, 5d
-        消融实验                :ablation, after halumem_exp, 4d
-        LoCoMo 可选扩展         :locomo_exp, 2026-06-08, 7d
+- A2 解决所有记忆幻觉；
+- A2 全面优于所有基线；
+- A2 解决动态更新；
+- A2 是记忆真伪判定器。
 
-    section 写作
-        Introduction 和 Related Work :writing1, 2026-06-01, 7d
-        Method 和 Experiment         :crit, writing2, 2026-06-09, 8d
-        Analysis 和 Limitations      :writing3, 2026-06-17, 5d
-        初稿整合与图表               :crit, draft, 2026-06-22, 6d
-        投稿前检查                   :milestone, submit_check, 2026-06-30, 0d
+### 9.2 推荐论文结构
+
+```text
+标题
+摘要
+1. 引言
+2. 相关工作
+3. 问题定义
+4. 方法：A2
+   4.1 检索后记忆准入
+   4.2 证据包构建
+   4.3 反证标注
+   4.4 自适应回答策略
+   4.5 审计轨迹
+5. 实验
+   5.1 数据集与设置
+   5.2 基线
+   5.3 指标
+   5.4 主结果
+   5.5 MMA 对比
+   5.6 MemOS Cloud 冒烟
+6. 分析
+   6.1 记忆冲突成功案例
+   6.2 动态更新失败分析
+   6.3 幻觉失败类型
+7. 局限
+8. 结论
 ```
 
----
+### 9.3 必须纳入的表格
 
-## 当前瓶颈
-
-| 瓶颈 | 具体表现 | 处理策略 |
-|---|---|---|
-| 方法边界需要钉死 | `admissibility` 与 `reliability` 容易被审稿人混为一谈 | 在 Problem Setup 中给出定义和反例 |
-| Soft Score 旧公式有漏洞 | 相似度不等于采纳 | 改成 LLM judge 的 Soft Adoption Score |
-| MMA baseline 必须正面对比 | MMA 是最危险近邻 | 在 HaluMem 上实现 MMA-like baseline |
-| LoCoMo 标签不足 | 无显式 hallucination GT | 第一版只做 QA/F1 或 Adversarial 子集代理，必要时手工补标 |
-| API 模型变化 | GPT-4o-mini 下架 | 改用 DeepSeek-v4 的 OpenAI-compatible 接口 |
-| 时间紧 | 6 月底前要看到论文形状 | 不再扩大 benchmark，先跑 HaluMem 主闭环 |
+- 控制器级 held-out2 对比；
+- 回答级公平提示对比；
+- A2 adaptive 最终结果；
+- MMA-ST / MMA-TRI / A2 对比；
+- 记忆冲突失败类型分析；
+- MemOS Cloud 冒烟结果，放附录或系统验证部分。
 
 ---
 
-## 立即下一步
+## 10. 后续版本计划
 
-1. 配置 HaluMem 评测的 `.env`，将 judge 模型换成 DeepSeek-v4 的 OpenAI-compatible API
-2. 抽查 `HaluMem-Medium.jsonl` 或当前已下载数据的 3 个 user 样本，确认 `memory_source`、`original_memories`、timestamp 等字段名
-3. 写 `a2_status.py`，先用规则把 memory 标成 `active / conflicted / deprecated / unverifiable`
-4. 写 `a2_gate.py`，把三动作门控接到 context 拼接前
-5. 跑一个最小样本：no-gate vs A2，看干扰记忆是否确实被隔离
-6. 再考虑 MMA-like baseline，不要在第一天就陷进完整复现
+### V0.4 当前封版内容
 
----
+- 检索后准入控制；
+- 反证标注；
+- 自适应回答；
+- HaluMem 主实验；
+- MMA 对比；
+- MemOS Cloud 冒烟。
 
-## 资料入口
+### V0.5 可选补强
 
-| 类型 | 路径 |
+- MMA reliability prompt 补实验；
+- 更严谨的统计显著性检验；
+- 更多人工案例审阅；
+- 把论文初稿补完整。
+
+### V1 方向
+
+若继续研发，应考虑：
+
+| 方向 | 目的 |
 |---|---|
-| 项目规则 | `D:\幻觉\CLAUDE.md` |
-| 最新交接 | `D:\幻觉\Claude code\A2研究_工作交接.md` |
-| 原始推进记录 | `D:\幻觉\notes\学术研究\之前对话.md` |
-| 论文总表 | `D:\幻觉\notes\学术研究\幻觉\GitHub论文总结.xlsx` |
-| HaluMem 仓库 | `D:\幻觉\github\HaluMem\` |
-| 论文 PDF | `D:\幻觉\Paper\` |
-| 研究笔记 | `D:\幻觉\notes\学术研究\幻觉\` |
+| 自然语言推理验证器 | 判断记忆与问题前提是否蕴含、矛盾或无关 |
+| 多记忆当前状态合成 | 解决动态更新不稳的问题 |
+| 学习式准入模型 | 替代纯规则准入 |
+| A2 + MMA 组合 | 同时利用可靠性分数和反证标注 |
+| LoCoMo / 多模态扩展 | 检验泛化能力 |
+
+这些不是当前 v0.4 的必需工作。
+
+---
+
+## 11. 当前优先级
+
+### 立即做
+
+1. 写论文初稿；
+2. 把 MMA 对比整合进实验部分；
+3. 明确主结论和局限；
+4. 整理案例分析；
+5. 准备图 1：A2 插入位置；
+6. 准备图 2：A2 内部流程。
+
+### 暂缓
+
+1. 动态更新继续调规则；
+2. MemOS 全量；
+3. LoCoMo；
+4. Mem-Gallery；
+5. 多模态；
+6. V1 verifier；
+7. 大规模重跑。
+
+---
+
+## 12. 当前最终判断
+
+A2-v0.4 已经完成第一版研究闭环。
+
+它实现了最初方法论中最关键的部分：
+
+- 检索后、推理前插入；
+- 不改记忆库；
+- 不改检索器；
+- 三类准入动作；
+- 反证标注；
+- 审计日志；
+- 基线对比；
+- HaluMem 验证。
+
+它尚未完成或不主张：
+
+- 通用动态更新求解；
+- 多后端正式全量验证；
+- 多模态验证；
+- 强自然语言推理验证；
+- 统计显著性检验；
+- 端到端学习。
+
+当前最准确的一句话是：
+
+> A2-v0.4 是一个检索后记忆证据准入与反证标注机制，在 HaluMem 的记忆冲突 / 错误前提纠正任务上显著优于 MMA 的可靠性重排；动态更新仍是后续版本需要解决的问题。
