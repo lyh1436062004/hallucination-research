@@ -1,0 +1,3 @@
+total=164 search_ok=164
+baseline={'correct': 91, 'omission': 42, 'hallucination': 31}
+A2={'correct': 59, 'omission': 98, 'hallucination': 7}

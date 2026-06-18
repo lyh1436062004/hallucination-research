@@ -1,0 +1,8 @@
+{
+  "backend": "memobase",
+  "scope": "a",
+  "n_assets": 0,
+  "status": "BLOCKED",
+  "reason": "local Memobase docker 127.0.0.1:8019 connection refused (WinError 10061); service down",
+  "rerun": "python build_context_assets.py --backend memobase --scope a once docker up"
+}

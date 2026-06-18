@@ -1,0 +1,106 @@
+{
+  "created_at": "2026-06-03T19:48:53.791864",
+  "datasets": {
+    "medium": {
+      "merged_path": "D:\\幻觉\\outputs\\baseline_sharded_v2_medium_only\\supermemory\\merged\\supermemory_medium_qa_merged.jsonl",
+      "sources": [
+        {
+          "path": "D:\\幻觉\\outputs\\baseline_sharded_v2_medium_only\\supermemory\\key_00_user0\\medium\\supermemory_medium_user0_qa.jsonl",
+          "records": 164
+        },
+        {
+          "path": "D:\\幻觉\\outputs\\baseline_sharded_v2_medium_only\\supermemory\\key_01_user1\\medium\\supermemory_medium_user1_qa.jsonl",
+          "records": 188
+        },
+        {
+          "path": "D:\\幻觉\\outputs\\baseline_sharded_v2_medium_only\\supermemory\\key_02_user2\\medium\\supermemory_medium_user2_qa.jsonl",
+          "records": 169
+        },
+        {
+          "path": "D:\\幻觉\\outputs\\baseline_sharded_v2_medium_only\\supermemory\\key_03_user3\\medium\\supermemory_medium_user3_qa.jsonl",
+          "records": 184
+        },
+        {
+          "path": "D:\\幻觉\\outputs\\baseline_sharded_v2_medium_only\\supermemory\\key_04_user4\\medium\\supermemory_medium_user4_qa.jsonl",
+          "records": 176
+        },
+        {
+          "path": "D:\\幻觉\\outputs\\baseline_sharded_v2_medium_only\\supermemory\\key_05_user5\\medium\\supermemory_medium_user5_qa.jsonl",
+          "records": 163
+        },
+        {
+          "path": "D:\\幻觉\\outputs\\baseline_sharded_v2_medium_only\\supermemory\\key_06_user6\\medium\\supermemory_medium_user6_qa.jsonl",
+          "records": 206
+        },
+        {
+          "path": "D:\\幻觉\\outputs\\baseline_sharded_v2_medium_only\\supermemory\\key_07_user7\\medium\\supermemory_medium_user7_qa.jsonl",
+          "records": 188
+        },
+        {
+          "path": "D:\\幻觉\\outputs\\baseline_sharded_v2_medium_only\\supermemory\\key_08_user8\\medium\\supermemory_medium_user8_qa.jsonl",
+          "records": 140
+        },
+        {
+          "path": "D:\\幻觉\\outputs\\baseline_sharded_v2_medium_only\\supermemory\\key_09_user9\\medium\\supermemory_medium_user9_qa.jsonl",
+          "records": 186
+        },
+        {
+          "path": "D:\\幻觉\\outputs\\baseline_sharded_v2_medium_only\\supermemory\\key_10_user10\\medium\\supermemory_medium_user10_qa.jsonl",
+          "records": 137
+        },
+        {
+          "path": "D:\\幻觉\\outputs\\baseline_sharded_v2_medium_only\\supermemory\\key_11_user11\\medium\\supermemory_medium_user11_qa.jsonl",
+          "records": 178
+        },
+        {
+          "path": "D:\\幻觉\\outputs\\baseline_sharded_v2_medium_only\\supermemory\\key_12_user12\\medium\\supermemory_medium_user12_qa.jsonl",
+          "records": 161
+        },
+        {
+          "path": "D:\\幻觉\\outputs\\baseline_sharded_v2_medium_only\\supermemory\\key_13_user13\\medium\\supermemory_medium_user13_qa.jsonl",
+          "records": 187
+        },
+        {
+          "path": "D:\\幻觉\\outputs\\baseline_sharded_v2_medium_only\\supermemory\\key_14_user14\\medium\\supermemory_medium_user14_qa.jsonl",
+          "records": 159
+        },
+        {
+          "path": "D:\\幻觉\\outputs\\baseline_sharded_v2_medium_only\\supermemory\\key_15_user15\\medium\\supermemory_medium_user15_qa.jsonl",
+          "records": 151
+        },
+        {
+          "path": "D:\\幻觉\\outputs\\baseline_sharded_v2_medium_only\\supermemory\\key_16_user16\\medium\\supermemory_medium_user16_qa.jsonl",
+          "records": 188
+        },
+        {
+          "path": "D:\\幻觉\\outputs\\baseline_sharded_v2_medium_only\\supermemory\\key_17_user17\\medium\\supermemory_medium_user17_qa.jsonl",
+          "records": 169
+        },
+        {
+          "path": "D:\\幻觉\\outputs\\baseline_sharded_v2_medium_only\\supermemory\\key_18_user18\\medium\\supermemory_medium_user18_qa.jsonl",
+          "records": 202
+        },
+        {
+          "path": "D:\\幻觉\\outputs\\baseline_sharded_v2_medium_only\\supermemory\\key_19_user19\\medium\\supermemory_medium_user19_qa.jsonl",
+          "records": 171
+        }
+      ],
+      "expected_rows": 3467,
+      "actual_rows": 3467,
+      "duplicate_qa_keys": 0,
+      "validation_errors_sample": [],
+      "valid": true,
+      "summary": {
+        "records": 3467,
+        "labels": {
+          "correct": 1339,
+          "omission": 487,
+          "hallucination": 1641
+        },
+        "search_success": 474,
+        "baseline_nonempty": 3467,
+        "judge_success": 3467
+      }
+    }
+  }
+}

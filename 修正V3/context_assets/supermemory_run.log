@@ -1,0 +1,13 @@
+=== assets backend=supermemory scope=a limit=0 key=sk-9df4e ===
+  [supermemory] det={'checked': True, 'n1': 2, 'n2': 2, 'identical': True, 'note': 'deterministic'}
+  [supermemory] q50
+  [supermemory] search fail: Connection error.
+  [supermemory] q100
+  [supermemory] search fail: Request timed out.
+  [supermemory] search fail: Request timed out.
+  [supermemory] q150
+  [supermemory] q200
+  [supermemory] q250
+  [supermemory] q300
+  [supermemory] q350
+[supermemory] DONE n=352 det={'checked': True, 'n1': 2, 'n2': 2, 'identical': True, 'note': 'deterministic'} -> D:\»Ã¾õ\ĞŞÕıV3\context_assets\supermemory_assets.jsonl

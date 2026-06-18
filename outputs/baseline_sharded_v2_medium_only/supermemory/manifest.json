@@ -1,0 +1,159 @@
+{
+  "created_at": "2026-06-03T11:55:35.637399",
+  "script": "D:\\幻觉\\脚本\\2.0-修复版\\run_supermemory_sharded_v2.py",
+  "out_root": "D:\\幻觉\\outputs\\baseline_sharded_v2_medium_only\\supermemory",
+  "datasets": [
+    "medium"
+  ],
+  "key_order": [
+    {
+      "key_idx": 0,
+      "key_user": "user0",
+      "key_prefixes": {
+        "medium": "sm_jvACatszP"
+      }
+    },
+    {
+      "key_idx": 1,
+      "key_user": "user1",
+      "key_prefixes": {
+        "medium": "sm_HJy6E4wKy"
+      }
+    },
+    {
+      "key_idx": 2,
+      "key_user": "user2",
+      "key_prefixes": {
+        "medium": "sm_c2A26Rg3N"
+      }
+    },
+    {
+      "key_idx": 3,
+      "key_user": "user3",
+      "key_prefixes": {
+        "medium": "sm_tvsJ9Un6v"
+      }
+    },
+    {
+      "key_idx": 4,
+      "key_user": "user4",
+      "key_prefixes": {
+        "medium": "sm_bQJZbchLm"
+      }
+    },
+    {
+      "key_idx": 5,
+      "key_user": "user5",
+      "key_prefixes": {
+        "medium": "sm_ECvGqDVVU"
+      }
+    },
+    {
+      "key_idx": 6,
+      "key_user": "user6",
+      "key_prefixes": {
+        "medium": "sm_M4tdh4BHq"
+      }
+    },
+    {
+      "key_idx": 7,
+      "key_user": "user7",
+      "key_prefixes": {
+        "medium": "sm_SwRbw9sVb"
+      }
+    },
+    {
+      "key_idx": 8,
+      "key_user": "user8",
+      "key_prefixes": {
+        "medium": "sm_hjppmt2xo"
+      }
+    },
+    {
+      "key_idx": 9,
+      "key_user": "user9",
+      "key_prefixes": {
+        "medium": "sm_3xKXRCjaR"
+      }
+    },
+    {
+      "key_idx": 10,
+      "key_user": "user10",
+      "key_prefixes": {
+        "medium": "sm_hunoiHUJc"
+      }
+    },
+    {
+      "key_idx": 11,
+      "key_user": "user11",
+      "key_prefixes": {
+        "medium": "sm_pSHiPFA8Y"
+      }
+    },
+    {
+      "key_idx": 12,
+      "key_user": "user12",
+      "key_prefixes": {
+        "medium": "sm_3Ao4tsdBV"
+      }
+    },
+    {
+      "key_idx": 13,
+      "key_user": "user13",
+      "key_prefixes": {
+        "medium": "sm_yW2ikC83b"
+      }
+    },
+    {
+      "key_idx": 14,
+      "key_user": "user14",
+      "key_prefixes": {
+        "medium": "sm_isB1SwJhj"
+      }
+    },
+    {
+      "key_idx": 15,
+      "key_user": "user15",
+      "key_prefixes": {
+        "medium": "sm_Qb5Ty4Bwh"
+      }
+    },
+    {
+      "key_idx": 16,
+      "key_user": "user16",
+      "key_prefixes": {
+        "medium": "sm_UDpJbUy1v"
+      }
+    },
+    {
+      "key_idx": 17,
+      "key_user": "user17",
+      "key_prefixes": {
+        "medium": "sm_fdSPcUoX8"
+      }
+    },
+    {
+      "key_idx": 18,
+      "key_user": "user18",
+      "key_prefixes": {
+        "medium": "sm_ghMHQvTs9"
+      }
+    },
+    {
+      "key_idx": 19,
+      "key_user": "user19",
+      "key_prefixes": {
+        "medium": "sm_42wdyFNin"
+      }
+    }
+  ],
+  "args": {
+    "keys_xlsx": "D:\\幻觉\\KEY2.0.xlsx",
+    "key_idx": null,
+    "dataset": "medium",
+    "out_root": "D:\\幻觉\\outputs\\baseline_sharded_v2_medium_only\\supermemory",
+    "supermemory_key": null,
+    "merge_only": false,
+    "deepseek_key": null
+  }
+}

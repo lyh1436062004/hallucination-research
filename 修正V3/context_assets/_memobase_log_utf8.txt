@@ -1,0 +1,2 @@
+=== assets backend=memobase scope=a limit=0 key=sk-9df4e ===
+[memobase] DONE n=0 det={} -> D:\幻觉\修正V3\context_assets\memobase_assets.jsonl

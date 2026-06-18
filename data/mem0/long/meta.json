@@ -1,0 +1,18 @@
+{
+  "system": "mem0",
+  "dataset": "long",
+  "n_questions": 3467,
+  "n_users": 20,
+  "baseline_CHO": {
+    "correct": 1077,
+    "hallucination": 484,
+    "omission": 1906
+  },
+  "raw_memories_nonempty": 3227,
+  "raw_nonempty_rate": 93.1,
+  "judge": "gold_only",
+  "model": "deepseek-chat",
+  "temperature": 0,
+  "source_path": "D:\\幻觉\\outputs\\baseline_full\\mem0_long\\mem0_long_qa.jsonl",
+  "note": "历史预跑文件(memzero-long)经gold_only统一重判(第十九次); raw从context字符串解析"
+}

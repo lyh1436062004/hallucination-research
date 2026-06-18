@@ -1,0 +1,1 @@
+[config] model=deepseek-chat temperature=0 base_url=https://api.deepseek.com key_prefix=sk-1da4d

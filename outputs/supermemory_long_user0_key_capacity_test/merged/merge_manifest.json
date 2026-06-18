@@ -1,0 +1,102 @@
+{
+  "created_at": "2026-06-03T10:28:25.436079",
+  "datasets": {
+    "long": {
+      "merged_path": "D:\\幻觉\\outputs\\supermemory_long_user0_key_capacity_test\\merged\\supermemory_long_qa_merged.jsonl",
+      "sources": [
+        {
+          "path": "D:\\幻觉\\outputs\\supermemory_long_user0_key_capacity_test\\key_00_user0\\long\\supermemory_long_user0_qa.jsonl",
+          "records": 0
+        },
+        {
+          "path": "D:\\幻觉\\outputs\\supermemory_long_user0_key_capacity_test\\key_01_user1\\long\\supermemory_long_user1_qa.jsonl",
+          "records": 0
+        },
+        {
+          "path": "D:\\幻觉\\outputs\\supermemory_long_user0_key_capacity_test\\key_02_user2\\long\\supermemory_long_user2_qa.jsonl",
+          "records": 0
+        },
+        {
+          "path": "D:\\幻觉\\outputs\\supermemory_long_user0_key_capacity_test\\key_03_user3\\long\\supermemory_long_user3_qa.jsonl",
+          "records": 0
+        },
+        {
+          "path": "D:\\幻觉\\outputs\\supermemory_long_user0_key_capacity_test\\key_04_user4\\long\\supermemory_long_user4_qa.jsonl",
+          "records": 0
+        },
+        {
+          "path": "D:\\幻觉\\outputs\\supermemory_long_user0_key_capacity_test\\key_05_user5\\long\\supermemory_long_user5_qa.jsonl",
+          "records": 0
+        },
+        {
+          "path": "D:\\幻觉\\outputs\\supermemory_long_user0_key_capacity_test\\key_06_user6\\long\\supermemory_long_user6_qa.jsonl",
+          "records": 0
+        },
+        {
+          "path": "D:\\幻觉\\outputs\\supermemory_long_user0_key_capacity_test\\key_07_user7\\long\\supermemory_long_user7_qa.jsonl",
+          "records": 0
+        },
+        {
+          "path": "D:\\幻觉\\outputs\\supermemory_long_user0_key_capacity_test\\key_08_user8\\long\\supermemory_long_user8_qa.jsonl",
+          "records": 0
+        },
+        {
+          "path": "D:\\幻觉\\outputs\\supermemory_long_user0_key_capacity_test\\key_09_user9\\long\\supermemory_long_user9_qa.jsonl",
+          "records": 0
+        },
+        {
+          "path": "D:\\幻觉\\outputs\\supermemory_long_user0_key_capacity_test\\key_10_user10\\long\\supermemory_long_user10_qa.jsonl",
+          "records": 0
+        },
+        {
+          "path": "D:\\幻觉\\outputs\\supermemory_long_user0_key_capacity_test\\key_11_user11\\long\\supermemory_long_user11_qa.jsonl",
+          "records": 0
+        },
+        {
+          "path": "D:\\幻觉\\outputs\\supermemory_long_user0_key_capacity_test\\key_12_user12\\long\\supermemory_long_user12_qa.jsonl",
+          "records": 0
+        },
+        {
+          "path": "D:\\幻觉\\outputs\\supermemory_long_user0_key_capacity_test\\key_13_user13\\long\\supermemory_long_user13_qa.jsonl",
+          "records": 0
+        },
+        {
+          "path": "D:\\幻觉\\outputs\\supermemory_long_user0_key_capacity_test\\key_14_user14\\long\\supermemory_long_user14_qa.jsonl",
+          "records": 0
+        },
+        {
+          "path": "D:\\幻觉\\outputs\\supermemory_long_user0_key_capacity_test\\key_15_user15\\long\\supermemory_long_user15_qa.jsonl",
+          "records": 0
+        },
+        {
+          "path": "D:\\幻觉\\outputs\\supermemory_long_user0_key_capacity_test\\key_16_user16\\long\\supermemory_long_user16_qa.jsonl",
+          "records": 0
+        },
+        {
+          "path": "D:\\幻觉\\outputs\\supermemory_long_user0_key_capacity_test\\key_17_user17\\long\\supermemory_long_user17_qa.jsonl",
+          "records": 0
+        },
+        {
+          "path": "D:\\幻觉\\outputs\\supermemory_long_user0_key_capacity_test\\key_18_user18\\long\\supermemory_long_user18_qa.jsonl",
+          "records": 0
+        },
+        {
+          "path": "D:\\幻觉\\outputs\\supermemory_long_user0_key_capacity_test\\key_19_user19\\long\\supermemory_long_user19_qa.jsonl",
+          "records": 0
+        }
+      ],
+      "expected_rows": 3467,
+      "actual_rows": 0,
+      "duplicate_qa_keys": 0,
+      "validation_errors_sample": [],
+      "valid": false,
+      "summary": {
+        "records": 0,
+        "labels": {},
+        "search_success": 0,
+        "baseline_nonempty": 0,
+        "judge_success": 0
+      }
+    }
+  }
+}

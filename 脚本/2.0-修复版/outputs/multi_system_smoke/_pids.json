@@ -1,0 +1,26 @@
+﻿[
+    {
+        "system":  "memos",
+        "pid":  42744,
+        "log":  "D:\\幻觉\\脚本\\2.0-修复版\\outputs\\multi_system_smoke\\memos\\stdout.log",
+        "err":  "D:\\幻觉\\脚本\\2.0-修复版\\outputs\\multi_system_smoke\\memos\\stderr.log"
+    },
+    {
+        "system":  "zep",
+        "pid":  41384,
+        "log":  "D:\\幻觉\\脚本\\2.0-修复版\\outputs\\multi_system_smoke\\zep\\stdout.log",
+        "err":  "D:\\幻觉\\脚本\\2.0-修复版\\outputs\\multi_system_smoke\\zep\\stderr.log"
+    },
+    {
+        "system":  "supermemory",
+        "pid":  40188,
+        "log":  "D:\\幻觉\\脚本\\2.0-修复版\\outputs\\multi_system_smoke\\supermemory\\stdout.log",
+        "err":  "D:\\幻觉\\脚本\\2.0-修复版\\outputs\\multi_system_smoke\\supermemory\\stderr.log"
+    },
+    {
+        "system":  "memobase",
+        "pid":  39304,
+        "log":  "D:\\幻觉\\脚本\\2.0-修复版\\outputs\\multi_system_smoke\\memobase\\stdout.log",
+        "err":  "D:\\幻觉\\脚本\\2.0-修复版\\outputs\\multi_system_smoke\\memobase\\stderr.log"
+    }
+]

@@ -1,0 +1,18 @@
+{
+  "system": "memos",
+  "dataset": "medium",
+  "n_questions": 3467,
+  "n_users": 20,
+  "baseline_CHO": {
+    "correct": 2270,
+    "hallucination": 848,
+    "omission": 349
+  },
+  "raw_memories_nonempty": 3467,
+  "raw_nonempty_rate": 100.0,
+  "judge": "gold_only",
+  "model": "deepseek-chat",
+  "temperature": 0,
+  "source_path": "D:\\幻觉\\outputs\\baseline_full\\memos_medium\\memos_medium_qa.jsonl",
+  "note": "集中跑, MEMOS_KEY云端; 完整"
+}

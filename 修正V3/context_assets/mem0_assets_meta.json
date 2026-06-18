@@ -1,0 +1,12 @@
+{
+  "backend": "mem0",
+  "scope": "b",
+  "n_assets": 3467,
+  "limit": 0,
+  "isolated_key_prefix": "sk-9df4e",
+  "built_at": "2026-05-31T23:32:40",
+  "determinism_check": {
+    "checked": false,
+    "reason": "offline file convert; deterministic by construction"
+  }
+}

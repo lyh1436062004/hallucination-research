@@ -1,0 +1,25 @@
+[memos] OPENAI_API_KEY prefix = sk-02e6c
+[memos] using Cloud API: https://memos.memtensor.cn/api/openmem/v1/add/message / /search/memory
+[memos] start add phase, 2 users
+[memos] add fail user=Martin Mark_smoke_v1 sess=18: HTTPSConnectionPool(host='memos.memtensor.cn', port=443): Max retries exceeded with url: /api/openmem/v1/add/message (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)')))
+[memos] add fail user=Martin Mark_smoke_v1 sess=53: HTTPSConnectionPool(host='memos.memtensor.cn', port=443): Max retries exceeded with url: /api/openmem/v1/add/message (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)')))
+[memos] user=Martin Mark_smoke_v1 add done, ok=63 fail=2
+[memos] user=Johnson Joseph_smoke_v1 add done, ok=140 fail=2
+[memos] start search+answer+judge for 352 questions
+[memos] search fail q17: HTTPSConnectionPool(host='memos.memtensor.cn', port=443): Max retries exceeded with url: /api/openmem/v1/search/memory (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)')))
+[memos] q25/352 search_ok=24 a2_ne=25
+[memos] q50/352 search_ok=49 a2_ne=50
+[memos] q75/352 search_ok=74 a2_ne=75
+[memos] q100/352 search_ok=99 a2_ne=100
+[memos] q125/352 search_ok=124 a2_ne=125
+[memos] q150/352 search_ok=149 a2_ne=150
+[memos] q175/352 search_ok=174 a2_ne=175
+[memos] q200/352 search_ok=199 a2_ne=200
+[memos] q225/352 search_ok=224 a2_ne=225
+[memos] q250/352 search_ok=249 a2_ne=250
+[memos] search fail q251: HTTPSConnectionPool(host='memos.memtensor.cn', port=443): Max retries exceeded with url: /api/openmem/v1/search/memory (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)')))
+[memos] q275/352 search_ok=273 a2_ne=275
+[memos] q300/352 search_ok=298 a2_ne=300
+[memos] q325/352 search_ok=323 a2_ne=325
+[memos] q350/352 search_ok=348 a2_ne=350
+[diag] -> D:\»Ã¾õ\½Å±¾\2.0-ÐÞ¸´°æ\outputs\multi_system_smoke\memos\smoke_memos_diag.md

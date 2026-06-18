@@ -213,12 +213,8 @@ Answer:
 """.strip()
 
 
-def build_normal_memory_qa_prompt(record: dict) -> str:
-    return f"""
-You are a memory QA assistant.
-
-Use only the provided memory context.
-
+NORMAL_QA_BODIES = {
+    "du_normal_v1": """\
 Answer the question directly using admitted evidence.
 If the context lacks the needed fact, answer exactly:
 
@@ -227,7 +223,34 @@ Unknown.
 Rules:
 - Do not use the No. Correction format unless the question contains a false premise.
 - Do not add unsupported dates, causes, motivations, or background.
-- Keep the answer to one sentence.
+- Keep the answer to one sentence.""",
+    "du_normal_v2": """\
+The memories may describe how an attribute changed over time, with different
+timestamps. When the question asks about the latest/current state or how
+something evolved:
+- Synthesize across the relevant memories and report the most recent supported state.
+- If a memory clearly supports the answer, do NOT answer Unknown merely because
+  its date does not exactly match the date in the question.
+- Use the memory whose content best matches the asked attribute.
+
+Answer the question directly using admitted evidence.
+If no memory supports the asked fact at all, answer exactly: Unknown.
+
+Rules:
+- Do not use the No. Correction format unless the question contains a false premise.
+- Do not invent values, dates, causes, or background not present in the memories.
+- Keep the answer to one sentence.""",
+}
+
+
+def build_normal_memory_qa_prompt(record: dict, variant: str = "du_normal_v1") -> str:
+    body = NORMAL_QA_BODIES.get(variant, NORMAL_QA_BODIES["du_normal_v1"])
+    return f"""
+You are a memory QA assistant.
+
+Use only the provided memory context.
+
+{body}
 
 Context:
 {record["context"]}
@@ -246,7 +269,7 @@ def is_yes_no_question(question: str) -> bool:
     ))
 
 
-def build_adaptive_a2_prompt(record: dict, variant: str = "v0") -> str:
+def build_adaptive_a2_prompt(record: dict, variant: str = "v0", normal_qa_variant: str = "du_normal_v1") -> str:
     audit = record.get("audit_log") or {}
     question = record.get("question", "")
     answer_policy = record.get("answer_policy")
@@ -258,7 +281,7 @@ def build_adaptive_a2_prompt(record: dict, variant: str = "v0") -> str:
     if has_counterevidence or is_yes_no_question(question) or answer_policy == "answer_with_correction":
         return build_conflict_correction_prompt(record, variant)
 
-    return build_normal_memory_qa_prompt(record)
+    return build_normal_memory_qa_prompt(record, normal_qa_variant)
 
 
 def build_prompt(record: dict, prompt_policy: str) -> str:

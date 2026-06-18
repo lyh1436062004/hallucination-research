@@ -1,0 +1,431 @@
+{
+  "source_jsonl": "outputs\\a2_ab5\\mem0_medium_ab5.jsonl",
+  "source_report": "outputs\\a2_ab5\\mem0_medium_ab5_report.md",
+  "record_count": 3467,
+  "note": "AB5 jsonl contains n_raw and A2-selected evidence, but does not contain full raw_memories.",
+  "required_fields": {
+    "qa_key / id": {
+      "present_count": 3467,
+      "missing_or_false_count": 0,
+      "available_for_all_records": true
+    },
+    "question": {
+      "present_count": 3467,
+      "missing_or_false_count": 0,
+      "available_for_all_records": true
+    },
+    "question_type": {
+      "present_count": 3467,
+      "missing_or_false_count": 0,
+      "available_for_all_records": true
+    },
+    "gold_answer": {
+      "present_count": 3467,
+      "missing_or_false_count": 0,
+      "available_for_all_records": true
+    },
+    "raw_memories": {
+      "present_count": 0,
+      "missing_or_false_count": 3467,
+      "available_for_all_records": false
+    },
+    "R0 response / label": {
+      "present_count": 3467,
+      "missing_or_false_count": 0,
+      "available_for_all_records": true
+    },
+    "A_gated response / label": {
+      "present_count": 3467,
+      "missing_or_false_count": 0,
+      "available_for_all_records": true
+    },
+    "B_gated response / label": {
+      "present_count": 3467,
+      "missing_or_false_count": 0,
+      "available_for_all_records": true
+    },
+    "A2 gate": {
+      "present_count": 3467,
+      "missing_or_false_count": 0,
+      "available_for_all_records": true
+    }
+  },
+  "top_level_fields": {
+    "a2_evidence": {
+      "types": {
+        "list": 3467
+      },
+      "present_count": 3467,
+      "missing_count": 0,
+      "nonempty_count": 410
+    },
+    "a2_gate": {
+      "types": {
+        "bool": 3467
+      },
+      "present_count": 3467,
+      "missing_count": 0,
+      "nonempty_count": 3467
+    },
+    "a2_gate_reason": {
+      "types": {
+        "str": 3467
+      },
+      "present_count": 3467,
+      "missing_count": 0,
+      "nonempty_count": 3467
+    },
+    "a2_n_candidates": {
+      "types": {
+        "int": 3467
+      },
+      "present_count": 3467,
+      "missing_count": 0,
+      "nonempty_count": 3467
+    },
+    "a_all_judge_rationale": {
+      "types": {
+        "str": 3467
+      },
+      "present_count": 3467,
+      "missing_count": 0,
+      "nonempty_count": 3467
+    },
+    "a_all_label": {
+      "types": {
+        "str": 3467
+      },
+      "present_count": 3467,
+      "missing_count": 0,
+      "nonempty_count": 3467
+    },
+    "a_all_response": {
+      "types": {
+        "str": 3467
+      },
+      "present_count": 3467,
+      "missing_count": 0,
+      "nonempty_count": 3467
+    },
+    "a_gated_judge_rationale": {
+      "types": {
+        "str": 3467
+      },
+      "present_count": 3467,
+      "missing_count": 0,
+      "nonempty_count": 3467
+    },
+    "a_gated_label": {
+      "types": {
+        "str": 3467
+      },
+      "present_count": 3467,
+      "missing_count": 0,
+      "nonempty_count": 3467
+    },
+    "a_gated_mode": {
+      "types": {
+        "str": 3467
+      },
+      "present_count": 3467,
+      "missing_count": 0,
+      "nonempty_count": 3467
+    },
+    "a_gated_response": {
+      "types": {
+        "str": 3467
+      },
+      "present_count": 3467,
+      "missing_count": 0,
+      "nonempty_count": 3467
+    },
+    "b_gated_judge_rationale": {
+      "types": {
+        "str": 3467
+      },
+      "present_count": 3467,
+      "missing_count": 0,
+      "nonempty_count": 3467
+    },
+    "b_gated_label": {
+      "types": {
+        "str": 3467
+      },
+      "present_count": 3467,
+      "missing_count": 0,
+      "nonempty_count": 3467
+    },
+    "b_gated_mode": {
+      "types": {
+        "str": 3467
+      },
+      "present_count": 3467,
+      "missing_count": 0,
+      "nonempty_count": 3467
+    },
+    "b_gated_response": {
+      "types": {
+        "str": 3467
+      },
+      "present_count": 3467,
+      "missing_count": 0,
+      "nonempty_count": 3467
+    },
+    "gate_yesno": {
+      "types": {
+        "bool": 3467
+      },
+      "present_count": 3467,
+      "missing_count": 0,
+      "nonempty_count": 3467
+    },
+    "gold_answer": {
+      "types": {
+        "str": 3467
+      },
+      "present_count": 3467,
+      "missing_count": 0,
+      "nonempty_count": 3467
+    },
+    "n_raw": {
+      "types": {
+        "int": 3467
+      },
+      "present_count": 3467,
+      "missing_count": 0,
+      "nonempty_count": 3467
+    },
+    "oracle_evidence": {
+      "types": {
+        "list": 3467
+      },
+      "present_count": 3467,
+      "missing_count": 0,
+      "nonempty_count": 640
+    },
+    "oracle_gate": {
+      "types": {
+        "bool": 3467
+      },
+      "present_count": 3467,
+      "missing_count": 0,
+      "nonempty_count": 3467
+    },
+    "oracle_gate_reason": {
+      "types": {
+        "str": 3467
+      },
+      "present_count": 3467,
+      "missing_count": 0,
+      "nonempty_count": 3467
+    },
+    "oracle_judge_rationale": {
+      "types": {
+        "str": 3467
+      },
+      "present_count": 3467,
+      "missing_count": 0,
+      "nonempty_count": 3467
+    },
+    "oracle_label": {
+      "types": {
+        "str": 3467
+      },
+      "present_count": 3467,
+      "missing_count": 0,
+      "nonempty_count": 3467
+    },
+    "oracle_mode": {
+      "types": {
+        "str": 3467
+      },
+      "present_count": 3467,
+      "missing_count": 0,
+      "nonempty_count": 3467
+    },
+    "oracle_n_candidates": {
+      "types": {
+        "int": 3467
+      },
+      "present_count": 3467,
+      "missing_count": 0,
+      "nonempty_count": 3467
+    },
+    "oracle_response": {
+      "types": {
+        "str": 3467
+      },
+      "present_count": 3467,
+      "missing_count": 0,
+      "nonempty_count": 3467
+    },
+    "qa_key": {
+      "types": {
+        "str": 3467
+      },
+      "present_count": 3467,
+      "missing_count": 0,
+      "nonempty_count": 3467
+    },
+    "question": {
+      "types": {
+        "str": 3467
+      },
+      "present_count": 3467,
+      "missing_count": 0,
+      "nonempty_count": 3467
+    },
+    "question_type": {
+      "types": {
+        "str": 3467
+      },
+      "present_count": 3467,
+      "missing_count": 0,
+      "nonempty_count": 3467
+    },
+    "r0_judge_rationale": {
+      "types": {
+        "str": 3467
+      },
+      "present_count": 3467,
+      "missing_count": 0,
+      "nonempty_count": 3467
+    },
+    "r0_label": {
+      "types": {
+        "str": 3467
+      },
+      "present_count": 3467,
+      "missing_count": 0,
+      "nonempty_count": 3467
+    },
+    "r0_response": {
+      "types": {
+        "str": 3467
+      },
+      "present_count": 3467,
+      "missing_count": 0,
+      "nonempty_count": 3467
+    }
+  },
+  "a2_evidence_fields": {
+    "confidence": {
+      "types": {
+        "int": 410
+      },
+      "occurrences": 410
+    },
+    "cues": {
+      "types": {
+        "list": 410
+      },
+      "occurrences": 410
+    },
+    "memory_id": {
+      "types": {
+        "str": 410
+      },
+      "occurrences": 410
+    },
+    "memory_ref": {
+      "types": {
+        "str": 410
+      },
+      "occurrences": 410
+    },
+    "memory_text": {
+      "types": {
+        "str": 410
+      },
+      "occurrences": 410
+    },
+    "overlap_tokens": {
+      "types": {
+        "list": 410
+      },
+      "occurrences": 410
+    },
+    "rank": {
+      "types": {
+        "int": 410
+      },
+      "occurrences": 410
+    },
+    "rationale": {
+      "types": {
+        "str": 410
+      },
+      "occurrences": 410
+    },
+    "relation": {
+      "types": {
+        "str": 410
+      },
+      "occurrences": 410
+    },
+    "topic_score": {
+      "types": {
+        "int": 410
+      },
+      "occurrences": 410
+    }
+  },
+  "triggered_case_auditability": {
+    "a2_gate_true": 410,
+    "b_gated_triggered": 410,
+    "a2_gate_equals_b_gated_triggered_set": true,
+    "triggered_with_a2_evidence": 410,
+    "triggered_with_selected_evidence_id": 410,
+    "triggered_with_selected_evidence_text": 410,
+    "triggered_with_relation_statement": 410,
+    "triggered_with_raw_memories": 0
+  },
+  "report_recalculation": {
+    "all": {
+      "recomputed": 3467,
+      "expected": 3467,
+      "match": true
+    },
+    "a2_gate": {
+      "recomputed": 410,
+      "expected": 410,
+      "match": true
+    },
+    "memory_conflict_gate": {
+      "recomputed": 406,
+      "expected": 406,
+      "match": true
+    },
+    "memory_conflict_total": {
+      "recomputed": 769,
+      "expected": 769,
+      "match": true
+    },
+    "dynamic_update_gate": {
+      "recomputed": 0,
+      "expected": 0,
+      "match": true
+    },
+    "dynamic_update_total": {
+      "recomputed": 180,
+      "expected": 180,
+      "match": true
+    },
+    "mc_r0_omission_gate": {
+      "recomputed": 223,
+      "expected": 223,
+      "match": true
+    },
+    "mc_r0_omission_total": {
+      "recomputed": 434,
+      "expected": 434,
+      "match": true
+    }
+  },
+  "transition_pool_counts": {
+    "r0_omission_to_b_gated_correct": 151,
+    "r0_omission_to_b_gated_hallucination": 66,
+    "r0_correct_to_b_gated_hallucination": 30,
+    "a_gated_hallucination_to_b_gated_correct": 58
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "system": "supermemory",
+  "dataset": "medium",
+  "n_questions": 3467,
+  "n_users": 20,
+  "baseline_CHO": {
+    "correct": 1339,
+    "hallucination": 1641,
+    "omission": 487
+  },
+  "raw_memories_nonempty": 474,
+  "raw_nonempty_rate": 13.7,
+  "judge": "gold_only",
+  "model": "deepseek-chat",
+  "temperature": 0,
+  "source_path": "D:\\幻觉\\outputs\\baseline_sharded_v2_medium_only\\supermemory\\merged\\supermemory_medium_qa_merged.jsonl",
+  "note": "一user一key分片(20key)合并; ★threshold=0.7导致86%空召回,search非空仅14%,数据质量存疑待重搜★"
+}

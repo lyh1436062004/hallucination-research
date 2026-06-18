@@ -1,0 +1,21 @@
+[supermemory] OPENAI_API_KEY prefix = sk-5d19b
+[supermemory] add phase
+[supermemory] user=Martin_Mark_smoke_v1 add ok=65 fail=0
+[supermemory] user=Johnson_Joseph_smoke_v1 add ok=142 fail=0
+[supermemory] waiting 30s for indexing...
+[supermemory] search+answer+judge 352
+[supermemory] q25/352 search_ok=25 a2_ne=25
+[supermemory] q50/352 search_ok=50 a2_ne=50
+[supermemory] q75/352 search_ok=75 a2_ne=75
+[supermemory] q100/352 search_ok=100 a2_ne=100
+[supermemory] q125/352 search_ok=125 a2_ne=125
+[supermemory] q150/352 search_ok=150 a2_ne=150
+[supermemory] q175/352 search_ok=175 a2_ne=175
+[supermemory] q200/352 search_ok=200 a2_ne=200
+[supermemory] q225/352 search_ok=225 a2_ne=225
+[supermemory] q250/352 search_ok=250 a2_ne=250
+[supermemory] q275/352 search_ok=275 a2_ne=275
+[supermemory] q300/352 search_ok=300 a2_ne=300
+[supermemory] q325/352 search_ok=325 a2_ne=325
+[supermemory] q350/352 search_ok=350 a2_ne=350
+[diag] -> D:\»Ã¾õ\½Å±¾\2.0-ÐÞ¸´°æ\outputs\multi_system_smoke\supermemory\smoke_supermemory_diag.md

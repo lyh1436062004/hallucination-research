@@ -1,0 +1,95 @@
+2026-06-03T04:17:24 [key 03] start user3 namespace=Sarah Garcia_mem0_medium_key03_base_v2 key_prefix=m0-V29et
+2026-06-03T04:17:26 [mem0] reset namespace: Sarah Garcia_mem0_medium_key03_base_v2
+2026-06-03T04:17:27 [key 03] add ok 1/73 session=1
+2026-06-03T04:17:27 [key 03] add ok 2/73 session=2
+2026-06-03T04:17:28 [key 03] add ok 3/73 session=3
+2026-06-03T04:17:29 [key 03] add ok 4/73 session=4
+2026-06-03T04:17:29 [key 03] add ok 5/73 session=5
+2026-06-03T04:17:30 [key 03] add ok 6/73 session=6
+2026-06-03T04:17:31 [key 03] add ok 7/73 session=7
+2026-06-03T04:17:31 [key 03] add ok 8/73 session=8
+2026-06-03T04:17:32 [key 03] add ok 9/73 session=9
+2026-06-03T04:17:33 [key 03] add ok 10/73 session=10
+2026-06-03T04:17:33 [key 03] add ok 11/73 session=11
+2026-06-03T04:17:34 [key 03] add ok 12/73 session=12
+2026-06-03T04:17:35 [key 03] add ok 13/73 session=13
+2026-06-03T04:17:35 [key 03] add ok 14/73 session=14
+2026-06-03T04:17:36 [key 03] add ok 15/73 session=15
+2026-06-03T04:17:37 [key 03] add ok 16/73 session=16
+2026-06-03T04:17:37 [key 03] add ok 17/73 session=17
+2026-06-03T04:17:38 [key 03] add ok 18/73 session=18
+2026-06-03T04:17:39 [key 03] add ok 19/73 session=19
+2026-06-03T04:17:39 [key 03] add ok 20/73 session=20
+2026-06-03T04:17:40 [key 03] add ok 21/73 session=21
+2026-06-03T04:17:41 [key 03] add ok 22/73 session=22
+2026-06-03T04:17:42 [key 03] add ok 23/73 session=23
+2026-06-03T04:17:42 [key 03] add ok 24/73 session=24
+2026-06-03T04:17:43 [key 03] add ok 25/73 session=25
+2026-06-03T04:17:44 [key 03] add ok 26/73 session=26
+2026-06-03T04:17:45 [key 03] add ok 27/73 session=27
+2026-06-03T04:17:45 [key 03] add ok 28/73 session=28
+2026-06-03T04:17:46 [key 03] add ok 29/73 session=29
+2026-06-03T04:17:47 [key 03] add ok 30/73 session=30
+2026-06-03T04:17:48 [key 03] add ok 31/73 session=31
+2026-06-03T04:17:48 [key 03] add ok 32/73 session=32
+2026-06-03T04:17:49 [key 03] add ok 33/73 session=33
+2026-06-03T04:17:50 [key 03] add ok 34/73 session=34
+2026-06-03T04:17:50 [key 03] add ok 35/73 session=35
+2026-06-03T04:17:51 [key 03] add ok 36/73 session=36
+2026-06-03T04:17:51 [key 03] add ok 37/73 session=37
+2026-06-03T04:17:52 [key 03] add ok 38/73 session=38
+2026-06-03T04:17:53 [key 03] add ok 39/73 session=39
+2026-06-03T04:17:54 [key 03] add ok 40/73 session=40
+2026-06-03T04:17:54 [key 03] add ok 41/73 session=41
+2026-06-03T04:17:55 [key 03] add ok 42/73 session=42
+2026-06-03T04:17:56 [key 03] add ok 43/73 session=43
+2026-06-03T04:17:56 [key 03] add ok 44/73 session=44
+2026-06-03T04:17:57 [key 03] add ok 45/73 session=45
+2026-06-03T04:17:58 [key 03] add ok 46/73 session=46
+2026-06-03T04:17:58 [key 03] add ok 47/73 session=47
+2026-06-03T04:17:59 [key 03] add ok 48/73 session=48
+2026-06-03T04:18:00 [key 03] add ok 49/73 session=49
+2026-06-03T04:18:01 [key 03] add ok 50/73 session=50
+2026-06-03T04:18:01 [key 03] add ok 51/73 session=51
+2026-06-03T04:18:02 [key 03] add ok 52/73 session=52
+2026-06-03T04:18:04 [key 03] add ok 53/73 session=53
+2026-06-03T04:18:05 [key 03] add ok 54/73 session=54
+2026-06-03T04:18:06 [key 03] add ok 55/73 session=55
+2026-06-03T04:18:07 [key 03] add ok 56/73 session=56
+2026-06-03T04:18:07 [key 03] add ok 57/73 session=57
+2026-06-03T04:18:08 [key 03] add ok 58/73 session=58
+2026-06-03T04:18:09 [key 03] add ok 59/73 session=59
+2026-06-03T04:18:09 [key 03] add ok 60/73 session=60
+2026-06-03T04:18:10 [key 03] add ok 61/73 session=61
+2026-06-03T04:18:11 [key 03] add ok 62/73 session=62
+2026-06-03T04:18:11 [key 03] add ok 63/73 session=63
+2026-06-03T04:18:12 [key 03] add ok 64/73 session=64
+2026-06-03T04:18:13 [key 03] add ok 65/73 session=65
+2026-06-03T04:18:13 [key 03] add ok 66/73 session=66
+2026-06-03T04:18:14 [key 03] add ok 67/73 session=67
+2026-06-03T04:18:15 [key 03] add ok 68/73 session=68
+2026-06-03T04:18:15 [key 03] add ok 69/73 session=69
+2026-06-03T04:18:16 [key 03] add ok 70/73 session=70
+2026-06-03T04:18:17 [key 03] add ok 71/73 session=71
+2026-06-03T04:18:17 [key 03] add ok 72/73 session=72
+2026-06-03T04:18:18 [key 03] add ok 73/73 session=73
+2026-06-03T04:18:20 [key 03] qa 1/184
+2026-06-03T04:19:19 [key 03] qa 25/184
+2026-06-03T04:20:21 [key 03] qa 50/184
+2026-06-03T04:21:41 [key 03] qa 75/184
+2026-06-03T04:22:41 [key 03] qa 100/184
+2026-06-03T04:23:44 [key 03] qa 125/184
+2026-06-03T04:24:47 [key 03] qa 150/184
+2026-06-03T04:25:48 [key 03] qa 175/184
+2026-06-03T04:26:11 [key 03] qa 184/184
+2026-06-03T04:26:11 [key 03] complete
+2026-06-03T04:32:06 [key 03] start user3 namespace=Sarah Garcia_mem0_medium_key03_base_v2 key_prefix=m0-V29et
+2026-06-03T04:32:08 [key 03] complete
+2026-06-03T04:47:44 [key 03] start user3 namespace=Sarah Garcia_mem0_medium_key03_base_v2 key_prefix=m0-V29et
+2026-06-03T04:47:45 [key 03] complete
+2026-06-03T05:14:01 [key 03] start user3 namespace=Sarah Garcia_mem0_medium_key03_base_v2 key_prefix=m0-V29et
+2026-06-03T05:14:03 [key 03] complete
+2026-06-03T05:38:04 [key 03] start user3 namespace=Sarah Garcia_mem0_medium_key03_base_v2 key_prefix=m0-V29et
+2026-06-03T05:38:06 [key 03] complete
+2026-06-03T05:59:11 [key 03] start user3 namespace=Sarah Garcia_mem0_medium_key03_base_v2 key_prefix=m0-V29et
+2026-06-03T05:59:12 [key 03] complete

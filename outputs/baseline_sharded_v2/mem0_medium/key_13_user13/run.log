@@ -1,0 +1,84 @@
+2026-06-03T05:48:57 [key 13] start user13 namespace=Williams Daniel_mem0_medium_key13_base_v2 key_prefix=m0-jAvEf
+2026-06-03T05:48:59 [mem0] reset namespace: Williams Daniel_mem0_medium_key13_base_v2
+2026-06-03T05:49:00 [key 13] add ok 1/70 session=1
+2026-06-03T05:49:00 [key 13] add ok 2/70 session=2
+2026-06-03T05:49:01 [key 13] add ok 3/70 session=3
+2026-06-03T05:49:02 [key 13] add ok 4/70 session=4
+2026-06-03T05:49:02 [key 13] add ok 5/70 session=5
+2026-06-03T05:49:04 [key 13] add ok 6/70 session=6
+2026-06-03T05:49:05 [key 13] add ok 7/70 session=7
+2026-06-03T05:49:05 [key 13] add ok 8/70 session=8
+2026-06-03T05:49:06 [key 13] add ok 9/70 session=9
+2026-06-03T05:49:07 [key 13] add ok 10/70 session=10
+2026-06-03T05:49:07 [key 13] add ok 11/70 session=11
+2026-06-03T05:49:08 [key 13] add ok 12/70 session=12
+2026-06-03T05:49:09 [key 13] add ok 13/70 session=13
+2026-06-03T05:49:09 [key 13] add ok 14/70 session=14
+2026-06-03T05:49:10 [key 13] add ok 15/70 session=15
+2026-06-03T05:49:11 [key 13] add ok 16/70 session=16
+2026-06-03T05:49:11 [key 13] add ok 17/70 session=17
+2026-06-03T05:49:12 [key 13] add ok 18/70 session=18
+2026-06-03T05:49:13 [key 13] add ok 19/70 session=19
+2026-06-03T05:49:13 [key 13] add ok 20/70 session=20
+2026-06-03T05:49:14 [key 13] add ok 21/70 session=21
+2026-06-03T05:49:15 [key 13] add ok 22/70 session=22
+2026-06-03T05:49:15 [key 13] add ok 23/70 session=23
+2026-06-03T05:49:16 [key 13] add ok 24/70 session=24
+2026-06-03T05:49:17 [key 13] add ok 25/70 session=25
+2026-06-03T05:49:17 [key 13] add ok 26/70 session=26
+2026-06-03T05:49:18 [key 13] add ok 27/70 session=27
+2026-06-03T05:49:19 [key 13] add ok 28/70 session=28
+2026-06-03T05:49:19 [key 13] add ok 29/70 session=29
+2026-06-03T05:49:20 [key 13] add ok 30/70 session=30
+2026-06-03T05:49:20 [key 13] add ok 31/70 session=31
+2026-06-03T05:49:21 [key 13] add ok 32/70 session=32
+2026-06-03T05:49:22 [key 13] add ok 33/70 session=33
+2026-06-03T05:49:22 [key 13] add ok 34/70 session=34
+2026-06-03T05:49:23 [key 13] add ok 35/70 session=35
+2026-06-03T05:49:24 [key 13] add ok 36/70 session=36
+2026-06-03T05:49:24 [key 13] add ok 37/70 session=37
+2026-06-03T05:49:25 [key 13] add ok 38/70 session=38
+2026-06-03T05:49:26 [key 13] add ok 39/70 session=39
+2026-06-03T05:49:26 [key 13] add ok 40/70 session=40
+2026-06-03T05:49:27 [key 13] add ok 41/70 session=41
+2026-06-03T05:49:27 [key 13] add ok 42/70 session=42
+2026-06-03T05:49:28 [key 13] add ok 43/70 session=43
+2026-06-03T05:49:29 [key 13] add ok 44/70 session=44
+2026-06-03T05:49:30 [key 13] add ok 45/70 session=45
+2026-06-03T05:49:30 [key 13] add ok 46/70 session=46
+2026-06-03T05:49:31 [key 13] add ok 47/70 session=47
+2026-06-03T05:49:32 [key 13] add ok 48/70 session=48
+2026-06-03T05:49:32 [key 13] add ok 49/70 session=49
+2026-06-03T05:49:33 [key 13] add ok 50/70 session=50
+2026-06-03T05:49:34 [key 13] add ok 51/70 session=51
+2026-06-03T05:49:34 [key 13] add ok 52/70 session=52
+2026-06-03T05:49:35 [key 13] add ok 53/70 session=53
+2026-06-03T05:49:36 [key 13] add ok 54/70 session=54
+2026-06-03T05:49:36 [key 13] add ok 55/70 session=55
+2026-06-03T05:49:37 [key 13] add ok 56/70 session=56
+2026-06-03T05:49:38 [key 13] add ok 57/70 session=57
+2026-06-03T05:49:38 [key 13] add ok 58/70 session=58
+2026-06-03T05:49:39 [key 13] add ok 59/70 session=59
+2026-06-03T05:49:39 [key 13] add ok 60/70 session=60
+2026-06-03T05:49:40 [key 13] add ok 61/70 session=61
+2026-06-03T05:49:41 [key 13] add ok 62/70 session=62
+2026-06-03T05:49:42 [key 13] add ok 63/70 session=63
+2026-06-03T05:49:42 [key 13] add ok 64/70 session=64
+2026-06-03T05:49:43 [key 13] add ok 65/70 session=65
+2026-06-03T05:49:43 [key 13] add ok 66/70 session=66
+2026-06-03T05:49:44 [key 13] add ok 67/70 session=67
+2026-06-03T05:49:45 [key 13] add ok 68/70 session=68
+2026-06-03T05:49:45 [key 13] add ok 69/70 session=69
+2026-06-03T05:49:46 [key 13] add ok 70/70 session=70
+2026-06-03T05:49:49 [key 13] qa 1/187
+2026-06-03T05:50:50 [key 13] qa 25/187
+2026-06-03T05:51:54 [key 13] qa 50/187
+2026-06-03T05:52:58 [key 13] qa 75/187
+2026-06-03T05:53:58 [key 13] qa 100/187
+2026-06-03T05:55:02 [key 13] qa 125/187
+2026-06-03T05:56:09 [key 13] qa 150/187
+2026-06-03T05:57:15 [key 13] qa 175/187
+2026-06-03T05:57:45 [key 13] qa 187/187
+2026-06-03T05:57:45 [key 13] complete
+2026-06-03T05:59:24 [key 13] start user13 namespace=Williams Daniel_mem0_medium_key13_base_v2 key_prefix=m0-jAvEf
+2026-06-03T05:59:25 [key 13] complete

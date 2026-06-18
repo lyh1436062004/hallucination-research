@@ -1,0 +1,3 @@
+total=164 search_ok=164
+baseline C/H/O={'omission': 30, 'correct': 61, 'hallucination': 73}
+A2 C/H/O={'correct': 41, 'omission': 117, 'hallucination': 6}

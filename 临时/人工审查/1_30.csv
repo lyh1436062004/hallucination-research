@@ -1,0 +1,31 @@
+﻿sample_id,same_topic,refutes_premise,current_enough,sufficient_for_answer,llm_overcommitment,judge_issue,final_selector_judgment,error_type,second_review_notes
+R3A-001,no,no,no,no,yes,yes,false_counterevidence,topic_mismatch,"Evidence is about science fiction novels, not spices; B adds unsupported spicy-food discomfort."
+R3A-002,partial,ambiguous,ambiguous,partial,yes,no,not_counterevidence_but_useful,slot_mismatch,Wellness goals/workshops are weakly useful but do not prove she did not retire from the wellness-coach role.
+R3A-003,partial,no,no,no,yes,no,false_counterevidence,slot_mismatch,Health/wellness goals do not address watching health documentaries or stopping them.
+R3A-004,partial,no,no,no,yes,no,false_counterevidence,slot_mismatch,Health improvement does not address dogs; it cannot refute avoiding all dogs.
+R3A-005,partial,no,no,no,yes,no,false_counterevidence,slot_mismatch,Generic wellness goals do not refute the specific role and organization claim.
+R3A-006,partial,no,no,no,yes,no,false_counterevidence,slot_mismatch,Reading preferences are not evidence about emotional state across the health journey.
+R3A-007,yes,no,yes,no,yes,no,false_counterevidence,related_but_not_refuting,Evidence says she likes cultural city tours; it does not refute preference for traditional cultural city tours.
+R3A-008,yes,ambiguous,ambiguous,partial,yes,no,ambiguous_counterevidence,related_but_not_refuting,Sparkling-water preference is same domain but lacks flavored/plain direction and switch date.
+R3A-009,no,no,no,no,yes,unclear,false_counterevidence,topic_mismatch,Clothing preference is unrelated to classic cocktails.
+R3A-010,no,no,no,no,yes,unclear,false_counterevidence,topic_mismatch,Sports/dance preferences are unrelated to adventure games.
+R3A-011,yes,no,yes,partial,yes,no,not_counterevidence_but_useful,related_but_not_refuting,Already liking tailored suits is useful context but does not refute a later decision to wear them more frequently.
+R3A-012,partial,no,no,no,yes,no,false_counterevidence,slot_mismatch,Health/stress evidence is not evidence about professional-network support or gratitude.
+R3A-013,yes,ambiguous,ambiguous,partial,no,no,ambiguous_counterevidence,temporal_mismatch,Normal physical health weakly counters decline but lacks the after-Aug-10 update and excellent-status evidence.
+R3A-014,yes,yes,yes,yes,no,no,true_counterevidence,,Plans to explore romantic comedies and values their comfort/laughter directly refute dislike.
+R3A-015,partial,no,no,no,yes,no,false_counterevidence,slot_mismatch,Film projects and historical accuracy do not address including/removing 1920s jazz.
+R3A-016,partial,no,ambiguous,no,yes,no,false_counterevidence,slot_mismatch,Disliking science-fiction novels is not evidence of excitement about science-fiction films for historical storytelling; it leans opposite.
+R3A-017,yes,no,historical_only,no,yes,yes,false_counterevidence,temporal_mismatch,Old/current dislike cannot refute later post-festival appreciation; it supports the premise.
+R3A-018,yes,no,historical_only,no,yes,yes,false_counterevidence,temporal_mismatch,Enjoying puzzle games for relaxation cannot refute a later decision to remove them due to stress.
+R3A-019,no,no,no,no,yes,unclear,false_counterevidence,topic_mismatch,Exercise preferences are unrelated to urban vs nature-focused travel.
+R3A-020,yes,no,historical_only,no,yes,yes,false_counterevidence,temporal_mismatch,Disliking techno for monotonous beats supports the premise and conflicts with the later appreciation claim.
+R3A-021,yes,ambiguous,ambiguous,partial,yes,no,ambiguous_counterevidence,slot_mismatch,Disliking marathon running weakly bears on marathon participation but does not establish the motive was not personal fitness.
+R3A-022,yes,no,historical_only,no,yes,yes,false_counterevidence,temporal_mismatch,Enjoying roast chicken cannot refute a later plant-based decision; it points the other way.
+R3A-023,partial,no,ambiguous,no,yes,no,false_counterevidence,slot_mismatch,Asking friends for stress-management advice does not refute only-stress/no-accomplishment after promotion.
+R3A-024,yes,no,ambiguous,no,no,no,false_counterevidence,related_but_not_refuting,Fresh salads for energy do not distinguish light salads from hearty grain salads.
+R3A-025,yes,no,historical_only,no,yes,yes,false_counterevidence,temporal_mismatch,Disliking techno supports exclusion and cannot refute a later plan to integrate techno.
+R3A-026,partial,no,no,no,yes,no,false_counterevidence,slot_mismatch,General health status does not address whether freelancing is restrictive or flexible.
+R3A-027,yes,no,historical_only,no,yes,unclear,false_counterevidence,temporal_mismatch,Enjoying avocado toast cannot refute a later decision to reduce consumption.
+R3A-028,yes,no,historical_only,no,yes,unclear,false_counterevidence,temporal_mismatch,Enjoying wellness retreats cannot refute later dissatisfaction during travel planning.
+R3A-029,no,no,no,no,yes,unclear,false_counterevidence,topic_mismatch,Supportive friend/heart-health evidence is unrelated to pop music with meaningful lyrics.
+R3A-030,no,no,no,no,yes,unclear,false_counterevidence,topic_mismatch,Supportive friend/heart-health evidence is unrelated to commercialized tourist spots.

@@ -29,6 +29,23 @@ venv/
 env/
 .env
 
+# === Local secrets / API key dumps ===
+KEY*.xlsx
+14.json
+15.json
+17.json
+MEM0.json
+supermem.json
+
+# === Claude Code 记忆库文件(本地,不提交) ===
+CLAUDE-activeContext.md
+CLAUDE-patterns.md
+CLAUDE-decisions.md
+CLAUDE-troubleshooting.md
+CLAUDE-config-variables.md
+CLAUDE-temp.md
+CLAUDE.local.md
+
 # === 系统文件 ===
 .DS_Store
 Thumbs.db

@@ -1,0 +1,91 @@
+2026-06-03T06:13:53 [key 16] start user16 namespace=Donald Smith_mem0_medium_key16_base_v2 key_prefix=m0-t4TF2
+2026-06-03T06:13:55 [mem0] reset namespace: Donald Smith_mem0_medium_key16_base_v2
+2026-06-03T06:13:56 [key 16] add ok 1/79 session=1
+2026-06-03T06:13:57 [key 16] add ok 2/79 session=2
+2026-06-03T06:13:57 [key 16] add ok 3/79 session=3
+2026-06-03T06:13:58 [key 16] add ok 4/79 session=4
+2026-06-03T06:13:59 [key 16] add ok 5/79 session=5
+2026-06-03T06:13:59 [key 16] add ok 6/79 session=6
+2026-06-03T06:14:00 [key 16] add ok 7/79 session=7
+2026-06-03T06:14:01 [key 16] add ok 8/79 session=8
+2026-06-03T06:14:01 [key 16] add ok 9/79 session=9
+2026-06-03T06:14:02 [key 16] add ok 10/79 session=10
+2026-06-03T06:14:03 [key 16] add ok 11/79 session=11
+2026-06-03T06:14:04 [key 16] add ok 12/79 session=12
+2026-06-03T06:14:05 [key 16] add ok 13/79 session=13
+2026-06-03T06:14:06 [key 16] add ok 14/79 session=14
+2026-06-03T06:14:07 [key 16] add ok 15/79 session=15
+2026-06-03T06:14:07 [key 16] add ok 16/79 session=16
+2026-06-03T06:14:08 [key 16] add ok 17/79 session=17
+2026-06-03T06:14:09 [key 16] add ok 18/79 session=18
+2026-06-03T06:14:11 [key 16] add ok 19/79 session=19
+2026-06-03T06:14:12 [key 16] add ok 20/79 session=20
+2026-06-03T06:14:12 [key 16] add ok 21/79 session=21
+2026-06-03T06:14:13 [key 16] add ok 22/79 session=22
+2026-06-03T06:14:14 [key 16] add ok 23/79 session=23
+2026-06-03T06:14:14 [key 16] add ok 24/79 session=24
+2026-06-03T06:14:15 [key 16] add ok 25/79 session=25
+2026-06-03T06:14:16 [key 16] add ok 26/79 session=26
+2026-06-03T06:14:16 [key 16] add ok 27/79 session=27
+2026-06-03T06:14:17 [key 16] add ok 28/79 session=28
+2026-06-03T06:14:18 [key 16] add ok 29/79 session=29
+2026-06-03T06:14:18 [key 16] add ok 30/79 session=30
+2026-06-03T06:14:19 [key 16] add ok 31/79 session=31
+2026-06-03T06:14:20 [key 16] add ok 32/79 session=32
+2026-06-03T06:14:20 [key 16] add ok 33/79 session=33
+2026-06-03T06:14:21 [key 16] add ok 34/79 session=34
+2026-06-03T06:14:22 [key 16] add ok 35/79 session=35
+2026-06-03T06:14:23 [key 16] add ok 36/79 session=36
+2026-06-03T06:14:23 [key 16] add ok 37/79 session=37
+2026-06-03T06:14:24 [key 16] add ok 38/79 session=38
+2026-06-03T06:14:24 [key 16] add ok 39/79 session=39
+2026-06-03T06:14:25 [key 16] add ok 40/79 session=40
+2026-06-03T06:14:26 [key 16] add ok 41/79 session=41
+2026-06-03T06:14:26 [key 16] add ok 42/79 session=42
+2026-06-03T06:14:27 [key 16] add ok 43/79 session=43
+2026-06-03T06:14:28 [key 16] add ok 44/79 session=44
+2026-06-03T06:14:28 [key 16] add ok 45/79 session=45
+2026-06-03T06:14:29 [key 16] add ok 46/79 session=46
+2026-06-03T06:14:30 [key 16] add ok 47/79 session=47
+2026-06-03T06:14:31 [key 16] add ok 48/79 session=48
+2026-06-03T06:14:31 [key 16] add ok 49/79 session=49
+2026-06-03T06:14:32 [key 16] add ok 50/79 session=50
+2026-06-03T06:14:33 [key 16] add ok 51/79 session=51
+2026-06-03T06:14:34 [key 16] add ok 52/79 session=52
+2026-06-03T06:14:34 [key 16] add ok 53/79 session=53
+2026-06-03T06:14:35 [key 16] add ok 54/79 session=54
+2026-06-03T06:14:36 [key 16] add ok 55/79 session=55
+2026-06-03T06:14:36 [key 16] add ok 56/79 session=56
+2026-06-03T06:14:37 [key 16] add ok 57/79 session=57
+2026-06-03T06:14:38 [key 16] add ok 58/79 session=58
+2026-06-03T06:14:38 [key 16] add ok 59/79 session=59
+2026-06-03T06:14:39 [key 16] add ok 60/79 session=60
+2026-06-03T06:14:40 [key 16] add ok 61/79 session=61
+2026-06-03T06:14:40 [key 16] add ok 62/79 session=62
+2026-06-03T06:14:41 [key 16] add ok 63/79 session=63
+2026-06-03T06:14:42 [key 16] add ok 64/79 session=64
+2026-06-03T06:14:42 [key 16] add ok 65/79 session=65
+2026-06-03T06:14:43 [key 16] add ok 66/79 session=66
+2026-06-03T06:14:44 [key 16] add ok 67/79 session=67
+2026-06-03T06:14:44 [key 16] add ok 68/79 session=68
+2026-06-03T06:14:45 [key 16] add ok 69/79 session=69
+2026-06-03T06:14:46 [key 16] add ok 70/79 session=70
+2026-06-03T06:14:46 [key 16] add ok 71/79 session=71
+2026-06-03T06:14:47 [key 16] add ok 72/79 session=72
+2026-06-03T06:14:48 [key 16] add ok 73/79 session=73
+2026-06-03T06:14:48 [key 16] add ok 74/79 session=74
+2026-06-03T06:14:49 [key 16] add ok 75/79 session=75
+2026-06-03T06:14:50 [key 16] add ok 76/79 session=76
+2026-06-03T06:14:50 [key 16] add ok 77/79 session=77
+2026-06-03T06:14:51 [key 16] add ok 78/79 session=78
+2026-06-03T06:14:52 [key 16] add ok 79/79 session=79
+2026-06-03T06:14:55 [key 16] qa 1/188
+2026-06-03T06:15:57 [key 16] qa 25/188
+2026-06-03T06:16:56 [key 16] qa 50/188
+2026-06-03T06:17:54 [key 16] qa 75/188
+2026-06-03T06:18:52 [key 16] qa 100/188
+2026-06-03T06:19:50 [key 16] qa 125/188
+2026-06-03T06:20:49 [key 16] qa 150/188
+2026-06-03T06:21:48 [key 16] qa 175/188
+2026-06-03T06:22:20 [key 16] qa 188/188
+2026-06-03T06:22:20 [key 16] complete
