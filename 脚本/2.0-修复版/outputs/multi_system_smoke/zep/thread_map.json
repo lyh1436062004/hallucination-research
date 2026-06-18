@@ -1,0 +1,16 @@
+[
+  {
+    "uuid": "2f1f897e-d67f-dbc5-6a7b-b7634a9e294f",
+    "user_name": "Martin Mark",
+    "user_id": "Martin_Mark_smoke_v1",
+    "thread_ids": [
+      "472c800e0c1d4908a7a5ec38da949f2a"
+    ]
+  },
+  {
+    "uuid": "8ece194a-885c-8e0c-359e-93a97220252c",
+    "user_name": "Johnson Joseph",
+    "user_id": "Johnson_Joseph_smoke_v1",
+    "thread_ids": []
+  }
+]

@@ -1,0 +1,63 @@
+[memobase] OPENAI_API_KEY prefix = sk-de9e1
+[memobase] add phase
+[memobase] user=Martin Mark_smoke_v1 add ok=65 fail=0
+[memobase] user=Johnson Joseph_smoke_v1 add ok=142 fail=0
+[memobase] search+answer+judge 352
+[memobase] q25/352 search_ok=25 a2_ne=25
+[memobase] q50/352 search_ok=50 a2_ne=50
+[memobase] q75/352 search_ok=75 a2_ne=75
+[memobase] q100/352 search_ok=100 a2_ne=100
+[memobase] q125/352 search_ok=125 a2_ne=125
+[memobase] q150/352 search_ok=150 a2_ne=150
+[memobase] q175/352 search_ok=175 a2_ne=175
+[memobase] search fail q178: Invalid JSON: Unterminated string starting at: line 1 column 30 (char 29)
+[memobase] search fail q182: Invalid JSON: Unterminated string starting at: line 1 column 30 (char 29)
+[memobase] search fail q185: Invalid JSON: Unterminated string starting at: line 1 column 30 (char 29)
+[memobase] q200/352 search_ok=197 a2_ne=200
+[memobase] search fail q207: Invalid JSON: Unterminated string starting at: line 1 column 30 (char 29)
+[memobase] search fail q212: Invalid JSON: Unterminated string starting at: line 1 column 30 (char 29)
+[memobase] search fail q213: Invalid JSON: Unterminated string starting at: line 1 column 30 (char 29)
+[memobase] search fail q222: Invalid JSON: Unterminated string starting at: line 1 column 30 (char 29)
+[memobase] search fail q223: Invalid JSON: Unterminated string starting at: line 1 column 30 (char 29)
+[memobase] q225/352 search_ok=217 a2_ne=225
+[memobase] search fail q233: Invalid JSON: Unterminated string starting at: line 1 column 30 (char 29)
+[memobase] search fail q239: Invalid JSON: Unterminated string starting at: line 1 column 30 (char 29)
+[memobase] search fail q243: Invalid JSON: Unterminated string starting at: line 1 column 30 (char 29)
+[memobase] search fail q244: Invalid JSON: Unterminated string starting at: line 1 column 30 (char 29)
+[memobase] search fail q246: Invalid JSON: Unterminated string starting at: line 1 column 30 (char 29)
+[memobase] search fail q248: Invalid JSON: Unterminated string starting at: line 1 column 30 (char 29)
+[memobase] q250/352 search_ok=236 a2_ne=250
+[memobase] search fail q252: Invalid JSON: Unterminated string starting at: line 1 column 30 (char 29)
+[memobase] search fail q254: Invalid JSON: Unterminated string starting at: line 1 column 30 (char 29)
+[memobase] search fail q263: Invalid JSON: Unterminated string starting at: line 1 column 30 (char 29)
+[memobase] search fail q269: Invalid JSON: Unterminated string starting at: line 1 column 30 (char 29)
+[memobase] search fail q270: Invalid JSON: Unterminated string starting at: line 1 column 30 (char 29)
+[memobase] q275/352 search_ok=256 a2_ne=275
+[memobase] search fail q280: Invalid JSON: Unterminated string starting at: line 1 column 30 (char 29)
+[memobase] search fail q282: Invalid JSON: Unterminated string starting at: line 1 column 30 (char 29)
+[memobase] search fail q283: Invalid JSON: Unterminated string starting at: line 1 column 30 (char 29)
+[memobase] search fail q284: Invalid JSON: Unterminated string starting at: line 1 column 30 (char 29)
+[memobase] search fail q285: Invalid JSON: Unterminated string starting at: line 1 column 30 (char 29)
+[memobase] search fail q288: Invalid JSON: Unterminated string starting at: line 1 column 30 (char 29)
+[memobase] search fail q290: Invalid JSON: Unterminated string starting at: line 1 column 30 (char 29)
+[memobase] search fail q294: Invalid JSON: Unterminated string starting at: line 1 column 30 (char 29)
+[memobase] search fail q298: Invalid JSON: Unterminated string starting at: line 1 column 30 (char 29)
+[memobase] search fail q299: Invalid JSON: Unterminated string starting at: line 1 column 30 (char 29)
+[memobase] q300/352 search_ok=271 a2_ne=300
+[memobase] search fail q303: Invalid JSON: Unterminated string starting at: line 1 column 30 (char 29)
+[memobase] search fail q306: Invalid JSON: Unterminated string starting at: line 1 column 30 (char 29)
+[memobase] search fail q312: Invalid JSON: Unterminated string starting at: line 1 column 30 (char 29)
+[memobase] search fail q313: Invalid JSON: Unterminated string starting at: line 1 column 30 (char 29)
+[memobase] search fail q314: Invalid JSON: Unterminated string starting at: line 1 column 30 (char 29)
+[memobase] search fail q319: Invalid JSON: Unterminated string starting at: line 1 column 30 (char 29)
+[memobase] search fail q320: Invalid JSON: Unterminated string starting at: line 1 column 30 (char 29)
+[memobase] search fail q321: Invalid JSON: Unterminated string starting at: line 1 column 30 (char 29)
+[memobase] q325/352 search_ok=288 a2_ne=325
+[memobase] search fail q327: Invalid JSON: Unterminated string starting at: line 1 column 30 (char 29)
+[memobase] search fail q333: Invalid JSON: Unterminated string starting at: line 1 column 30 (char 29)
+[memobase] search fail q336: Invalid JSON: Unterminated string starting at: line 1 column 30 (char 29)
+[memobase] search fail q337: Invalid JSON: Unterminated string starting at: line 1 column 30 (char 29)
+[memobase] search fail q339: Invalid JSON: Unterminated string starting at: line 1 column 30 (char 29)
+[memobase] search fail q342: Invalid JSON: Unterminated string starting at: line 1 column 30 (char 29)
+[memobase] q350/352 search_ok=307 a2_ne=350
+[diag] -> D:\»Ã¾õ\½Å±¾\2.0-ÐÞ¸´°æ\outputs\multi_system_smoke\memobase\smoke_memobase_diag.md

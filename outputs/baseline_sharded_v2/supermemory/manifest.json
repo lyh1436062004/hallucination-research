@@ -1,0 +1,118 @@
+{
+  "created_at": "2026-06-03T09:33:39.859624",
+  "script": "D:\\幻觉\\脚本\\2.0-修复版\\run_supermemory_sharded_v2.py",
+  "out_root": "D:\\幻觉\\outputs\\baseline_sharded_v2\\supermemory",
+  "datasets": [
+    "medium",
+    "long"
+  ],
+  "key_order": [
+    {
+      "key_idx": 0,
+      "key_user": "user0",
+      "key_prefix": "sm_af3ty6jzZ"
+    },
+    {
+      "key_idx": 1,
+      "key_user": "user1",
+      "key_prefix": "sm_HJy6E4wKy"
+    },
+    {
+      "key_idx": 2,
+      "key_user": "user2",
+      "key_prefix": "sm_c2A26Rg3N"
+    },
+    {
+      "key_idx": 3,
+      "key_user": "user3",
+      "key_prefix": "sm_tvsJ9Un6v"
+    },
+    {
+      "key_idx": 4,
+      "key_user": "user4",
+      "key_prefix": "sm_bQJZbchLm"
+    },
+    {
+      "key_idx": 5,
+      "key_user": "user5",
+      "key_prefix": "sm_ECvGqDVVU"
+    },
+    {
+      "key_idx": 6,
+      "key_user": "user6",
+      "key_prefix": "sm_M4tdh4BHq"
+    },
+    {
+      "key_idx": 7,
+      "key_user": "user7",
+      "key_prefix": "sm_SwRbw9sVb"
+    },
+    {
+      "key_idx": 8,
+      "key_user": "user8",
+      "key_prefix": "sm_hjppmt2xo"
+    },
+    {
+      "key_idx": 9,
+      "key_user": "user9",
+      "key_prefix": "sm_3xKXRCjaR"
+    },
+    {
+      "key_idx": 10,
+      "key_user": "user10",
+      "key_prefix": "sm_hunoiHUJc"
+    },
+    {
+      "key_idx": 11,
+      "key_user": "user11",
+      "key_prefix": "sm_pSHiPFA8Y"
+    },
+    {
+      "key_idx": 12,
+      "key_user": "user12",
+      "key_prefix": "sm_3Ao4tsdBV"
+    },
+    {
+      "key_idx": 13,
+      "key_user": "user13",
+      "key_prefix": "sm_yW2ikC83b"
+    },
+    {
+      "key_idx": 14,
+      "key_user": "user14",
+      "key_prefix": "sm_isB1SwJhj"
+    },
+    {
+      "key_idx": 15,
+      "key_user": "user15",
+      "key_prefix": "sm_Qb5Ty4Bwh"
+    },
+    {
+      "key_idx": 16,
+      "key_user": "user16",
+      "key_prefix": "sm_UDpJbUy1v"
+    },
+    {
+      "key_idx": 17,
+      "key_user": "user17",
+      "key_prefix": "sm_fdSPcUoX8"
+    },
+    {
+      "key_idx": 18,
+      "key_user": "user18",
+      "key_prefix": "sm_ghMHQvTs9"
+    },
+    {
+      "key_idx": 19,
+      "key_user": "user19",
+      "key_prefix": "sm_42wdyFNin"
+    }
+  ],
+  "args": {
+    "keys_xlsx": "D:\\幻觉\\KEY2.0.xlsx",
+    "key_idx": 0,
+    "dataset": "long",
+    "merge_only": false,
+    "deepseek_key": null
+  }
+}

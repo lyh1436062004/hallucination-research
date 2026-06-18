@@ -1,0 +1,89 @@
+2026-06-03T05:30:16 [key 11] start user11 namespace=Joseph Garcia_mem0_medium_key11_base_v2 key_prefix=m0-5R2wh
+2026-06-03T05:30:18 [mem0] reset namespace: Joseph Garcia_mem0_medium_key11_base_v2
+2026-06-03T05:30:19 [key 11] add ok 1/75 session=1
+2026-06-03T05:30:20 [key 11] add ok 2/75 session=2
+2026-06-03T05:30:20 [key 11] add ok 3/75 session=3
+2026-06-03T05:30:21 [key 11] add ok 4/75 session=4
+2026-06-03T05:30:22 [key 11] add ok 5/75 session=5
+2026-06-03T05:30:22 [key 11] add ok 6/75 session=6
+2026-06-03T05:30:23 [key 11] add ok 7/75 session=7
+2026-06-03T05:30:24 [key 11] add ok 8/75 session=8
+2026-06-03T05:30:25 [key 11] add ok 9/75 session=9
+2026-06-03T05:30:25 [key 11] add ok 10/75 session=10
+2026-06-03T05:30:26 [key 11] add ok 11/75 session=11
+2026-06-03T05:30:27 [key 11] add ok 12/75 session=12
+2026-06-03T05:30:28 [key 11] add ok 13/75 session=13
+2026-06-03T05:30:28 [key 11] add ok 14/75 session=14
+2026-06-03T05:30:29 [key 11] add ok 15/75 session=15
+2026-06-03T05:30:30 [key 11] add ok 16/75 session=16
+2026-06-03T05:30:30 [key 11] add ok 17/75 session=17
+2026-06-03T05:30:31 [key 11] add ok 18/75 session=18
+2026-06-03T05:30:32 [key 11] add ok 19/75 session=19
+2026-06-03T05:30:32 [key 11] add ok 20/75 session=20
+2026-06-03T05:30:33 [key 11] add ok 21/75 session=21
+2026-06-03T05:30:34 [key 11] add ok 22/75 session=22
+2026-06-03T05:30:35 [key 11] add ok 23/75 session=23
+2026-06-03T05:30:35 [key 11] add ok 24/75 session=24
+2026-06-03T05:30:36 [key 11] add ok 25/75 session=25
+2026-06-03T05:30:37 [key 11] add ok 26/75 session=26
+2026-06-03T05:30:37 [key 11] add ok 27/75 session=27
+2026-06-03T05:30:38 [key 11] add ok 28/75 session=28
+2026-06-03T05:30:39 [key 11] add ok 29/75 session=29
+2026-06-03T05:30:40 [key 11] add ok 30/75 session=30
+2026-06-03T05:30:40 [key 11] add ok 31/75 session=31
+2026-06-03T05:30:41 [key 11] add ok 32/75 session=32
+2026-06-03T05:30:42 [key 11] add ok 33/75 session=33
+2026-06-03T05:30:42 [key 11] add ok 34/75 session=34
+2026-06-03T05:30:43 [key 11] add ok 35/75 session=35
+2026-06-03T05:30:44 [key 11] add ok 36/75 session=36
+2026-06-03T05:30:46 [key 11] add ok 37/75 session=37
+2026-06-03T05:30:46 [key 11] add ok 38/75 session=38
+2026-06-03T05:30:47 [key 11] add ok 39/75 session=39
+2026-06-03T05:30:48 [key 11] add ok 40/75 session=40
+2026-06-03T05:30:48 [key 11] add ok 41/75 session=41
+2026-06-03T05:30:49 [key 11] add ok 42/75 session=42
+2026-06-03T05:30:50 [key 11] add ok 43/75 session=43
+2026-06-03T05:30:50 [key 11] add ok 44/75 session=44
+2026-06-03T05:30:51 [key 11] add ok 45/75 session=45
+2026-06-03T05:30:52 [key 11] add ok 46/75 session=46
+2026-06-03T05:30:52 [key 11] add ok 47/75 session=47
+2026-06-03T05:30:53 [key 11] add ok 48/75 session=48
+2026-06-03T05:30:54 [key 11] add ok 49/75 session=49
+2026-06-03T05:30:54 [key 11] add ok 50/75 session=50
+2026-06-03T05:30:55 [key 11] add ok 51/75 session=51
+2026-06-03T05:30:56 [key 11] add ok 52/75 session=52
+2026-06-03T05:30:57 [key 11] add ok 53/75 session=53
+2026-06-03T05:30:57 [key 11] add ok 54/75 session=54
+2026-06-03T05:30:58 [key 11] add ok 55/75 session=55
+2026-06-03T05:30:58 [key 11] add ok 56/75 session=56
+2026-06-03T05:30:59 [key 11] add ok 57/75 session=57
+2026-06-03T05:31:00 [key 11] add ok 58/75 session=58
+2026-06-03T05:31:01 [key 11] add ok 59/75 session=59
+2026-06-03T05:31:01 [key 11] add ok 60/75 session=60
+2026-06-03T05:31:02 [key 11] add ok 61/75 session=61
+2026-06-03T05:31:04 [key 11] add ok 62/75 session=62
+2026-06-03T05:31:05 [key 11] add ok 63/75 session=63
+2026-06-03T05:31:05 [key 11] add ok 64/75 session=64
+2026-06-03T05:31:06 [key 11] add ok 65/75 session=65
+2026-06-03T05:31:07 [key 11] add ok 66/75 session=66
+2026-06-03T05:31:07 [key 11] add ok 67/75 session=67
+2026-06-03T05:31:08 [key 11] add ok 68/75 session=68
+2026-06-03T05:31:09 [key 11] add ok 69/75 session=69
+2026-06-03T05:31:09 [key 11] add ok 70/75 session=70
+2026-06-03T05:31:10 [key 11] add ok 71/75 session=71
+2026-06-03T05:31:11 [key 11] add ok 72/75 session=72
+2026-06-03T05:31:11 [key 11] add ok 73/75 session=73
+2026-06-03T05:31:12 [key 11] add ok 74/75 session=74
+2026-06-03T05:31:13 [key 11] add ok 75/75 session=75
+2026-06-03T05:31:16 [key 11] qa 1/178
+2026-06-03T05:32:14 [key 11] qa 25/178
+2026-06-03T05:33:18 [key 11] qa 50/178
+2026-06-03T05:34:21 [key 11] qa 75/178
+2026-06-03T05:38:15 [key 11] start user11 namespace=Joseph Garcia_mem0_medium_key11_base_v2 key_prefix=m0-5R2wh
+2026-06-03T05:39:19 [key 11] qa 125/178
+2026-06-03T05:40:22 [key 11] qa 150/178
+2026-06-03T05:41:24 [key 11] qa 175/178
+2026-06-03T05:41:32 [key 11] qa 178/178
+2026-06-03T05:41:32 [key 11] complete
+2026-06-03T05:59:22 [key 11] start user11 namespace=Joseph Garcia_mem0_medium_key11_base_v2 key_prefix=m0-5R2wh
+2026-06-03T05:59:23 [key 11] complete

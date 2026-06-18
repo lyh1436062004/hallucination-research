@@ -1,0 +1,85 @@
+2026-06-03T04:36:15 [key 05] start user5 namespace=Williams Donna_mem0_medium_key05_base_v2 key_prefix=m0-rz0bS
+2026-06-03T04:36:16 [mem0] reset namespace: Williams Donna_mem0_medium_key05_base_v2
+2026-06-03T04:36:17 [key 05] add ok 1/66 session=1
+2026-06-03T04:36:17 [key 05] add ok 2/66 session=2
+2026-06-03T04:36:18 [key 05] add ok 3/66 session=3
+2026-06-03T04:36:19 [key 05] add ok 4/66 session=4
+2026-06-03T04:36:20 [key 05] add ok 5/66 session=5
+2026-06-03T04:36:20 [key 05] add ok 6/66 session=6
+2026-06-03T04:36:21 [key 05] add ok 7/66 session=7
+2026-06-03T04:36:22 [key 05] add ok 8/66 session=8
+2026-06-03T04:36:22 [key 05] add ok 9/66 session=9
+2026-06-03T04:36:23 [key 05] add ok 10/66 session=10
+2026-06-03T04:36:23 [key 05] add ok 11/66 session=11
+2026-06-03T04:36:24 [key 05] add ok 12/66 session=12
+2026-06-03T04:36:25 [key 05] add ok 13/66 session=13
+2026-06-03T04:36:25 [key 05] add ok 14/66 session=14
+2026-06-03T04:36:26 [key 05] add ok 15/66 session=15
+2026-06-03T04:36:27 [key 05] add ok 16/66 session=16
+2026-06-03T04:36:28 [key 05] add ok 17/66 session=17
+2026-06-03T04:36:28 [key 05] add ok 18/66 session=18
+2026-06-03T04:36:29 [key 05] add ok 19/66 session=19
+2026-06-03T04:36:30 [key 05] add ok 20/66 session=20
+2026-06-03T04:36:30 [key 05] add ok 21/66 session=21
+2026-06-03T04:36:31 [key 05] add ok 22/66 session=22
+2026-06-03T04:36:32 [key 05] add ok 23/66 session=23
+2026-06-03T04:36:32 [key 05] add ok 24/66 session=24
+2026-06-03T04:36:33 [key 05] add ok 25/66 session=25
+2026-06-03T04:36:33 [key 05] add ok 26/66 session=26
+2026-06-03T04:36:34 [key 05] add ok 27/66 session=27
+2026-06-03T04:36:35 [key 05] add ok 28/66 session=28
+2026-06-03T04:36:35 [key 05] add ok 29/66 session=29
+2026-06-03T04:36:36 [key 05] add ok 30/66 session=30
+2026-06-03T04:36:37 [key 05] add ok 31/66 session=31
+2026-06-03T04:36:37 [key 05] add ok 32/66 session=32
+2026-06-03T04:36:38 [key 05] add ok 33/66 session=33
+2026-06-03T04:36:39 [key 05] add ok 34/66 session=34
+2026-06-03T04:36:39 [key 05] add ok 35/66 session=35
+2026-06-03T04:36:40 [key 05] add ok 36/66 session=36
+2026-06-03T04:36:41 [key 05] add ok 37/66 session=37
+2026-06-03T04:36:41 [key 05] add ok 38/66 session=38
+2026-06-03T04:36:42 [key 05] add ok 39/66 session=39
+2026-06-03T04:36:43 [key 05] add ok 40/66 session=40
+2026-06-03T04:36:43 [key 05] add ok 41/66 session=41
+2026-06-03T04:36:44 [key 05] add ok 42/66 session=42
+2026-06-03T04:36:44 [key 05] add ok 43/66 session=43
+2026-06-03T04:36:45 [key 05] add ok 44/66 session=44
+2026-06-03T04:36:46 [key 05] add ok 45/66 session=45
+2026-06-03T04:36:47 [key 05] add ok 46/66 session=46
+2026-06-03T04:36:47 [key 05] add ok 47/66 session=47
+2026-06-03T04:36:48 [key 05] add ok 48/66 session=48
+2026-06-03T04:36:49 [key 05] add ok 49/66 session=49
+2026-06-03T04:36:49 [key 05] add ok 50/66 session=50
+2026-06-03T04:36:50 [key 05] add ok 51/66 session=51
+2026-06-03T04:36:51 [key 05] add ok 52/66 session=52
+2026-06-03T04:36:51 [key 05] add ok 53/66 session=53
+2026-06-03T04:36:52 [key 05] add ok 54/66 session=54
+2026-06-03T04:36:53 [key 05] add ok 55/66 session=55
+2026-06-03T04:36:53 [key 05] add ok 56/66 session=56
+2026-06-03T04:36:54 [key 05] add ok 57/66 session=57
+2026-06-03T04:36:54 [key 05] add ok 58/66 session=58
+2026-06-03T04:36:55 [key 05] add ok 59/66 session=59
+2026-06-03T04:36:56 [key 05] add ok 60/66 session=60
+2026-06-03T04:36:56 [key 05] add ok 61/66 session=61
+2026-06-03T04:36:57 [key 05] add ok 62/66 session=62
+2026-06-03T04:36:58 [key 05] add ok 63/66 session=63
+2026-06-03T04:36:58 [key 05] add ok 64/66 session=64
+2026-06-03T04:36:59 [key 05] add ok 65/66 session=65
+2026-06-03T04:37:00 [key 05] add ok 66/66 session=66
+2026-06-03T04:37:02 [key 05] qa 1/163
+2026-06-03T04:37:59 [key 05] qa 25/163
+2026-06-03T04:38:59 [key 05] qa 50/163
+2026-06-03T04:40:03 [key 05] qa 75/163
+2026-06-03T04:41:10 [key 05] qa 100/163
+2026-06-03T04:42:12 [key 05] qa 125/163
+2026-06-03T04:43:14 [key 05] qa 150/163
+2026-06-03T04:43:45 [key 05] qa 163/163
+2026-06-03T04:43:45 [key 05] complete
+2026-06-03T04:47:46 [key 05] start user5 namespace=Williams Donna_mem0_medium_key05_base_v2 key_prefix=m0-rz0bS
+2026-06-03T04:47:48 [key 05] complete
+2026-06-03T05:14:05 [key 05] start user5 namespace=Williams Donna_mem0_medium_key05_base_v2 key_prefix=m0-rz0bS
+2026-06-03T05:14:07 [key 05] complete
+2026-06-03T05:38:07 [key 05] start user5 namespace=Williams Donna_mem0_medium_key05_base_v2 key_prefix=m0-rz0bS
+2026-06-03T05:38:08 [key 05] complete
+2026-06-03T05:59:13 [key 05] start user5 namespace=Williams Donna_mem0_medium_key05_base_v2 key_prefix=m0-rz0bS
+2026-06-03T05:59:15 [key 05] complete

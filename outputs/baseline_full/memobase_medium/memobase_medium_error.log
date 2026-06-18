@@ -1,0 +1,16 @@
+Traceback (most recent call last):
+  File "D:\幻觉\脚本\2.0-修复版\run_memobase_medium_baseline.py", line 832, in health_check
+    print("[health] ✅ Port 8019 reachable")
+UnicodeEncodeError: 'gbk' codec can't encode character '\u2705' in position 9: illegal multibyte sequence
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "D:\幻觉\脚本\2.0-修复版\run_memobase_medium_baseline.py", line 888, in <module>
+    main()
+  File "D:\幻觉\脚本\2.0-修复版\run_memobase_medium_baseline.py", line 854, in main
+    if not health_check():
+           ^^^^^^^^^^^^^^
+  File "D:\幻觉\脚本\2.0-修复版\run_memobase_medium_baseline.py", line 838, in health_check
+    print(f"[health] ❌ Port 8019 check error: {e}")
+UnicodeEncodeError: 'gbk' codec can't encode character '\u274c' in position 9: illegal multibyte sequence

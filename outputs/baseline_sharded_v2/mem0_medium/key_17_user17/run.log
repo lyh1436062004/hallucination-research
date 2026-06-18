@@ -1,0 +1,81 @@
+2026-06-03T06:22:20 [key 17] start user17 namespace=Karen Brown_mem0_medium_key17_base_v2 key_prefix=m0-ouz41
+2026-06-03T06:22:22 [mem0] reset namespace: Karen Brown_mem0_medium_key17_base_v2
+2026-06-03T06:22:23 [key 17] add ok 1/70 session=1
+2026-06-03T06:22:23 [key 17] add ok 2/70 session=2
+2026-06-03T06:22:24 [key 17] add ok 3/70 session=3
+2026-06-03T06:22:25 [key 17] add ok 4/70 session=4
+2026-06-03T06:22:25 [key 17] add ok 5/70 session=5
+2026-06-03T06:22:26 [key 17] add ok 6/70 session=6
+2026-06-03T06:22:27 [key 17] add ok 7/70 session=7
+2026-06-03T06:22:27 [key 17] add ok 8/70 session=8
+2026-06-03T06:22:28 [key 17] add ok 9/70 session=9
+2026-06-03T06:22:29 [key 17] add ok 10/70 session=10
+2026-06-03T06:22:30 [key 17] add ok 11/70 session=11
+2026-06-03T06:22:30 [key 17] add ok 12/70 session=12
+2026-06-03T06:22:31 [key 17] add ok 13/70 session=13
+2026-06-03T06:22:32 [key 17] add ok 14/70 session=14
+2026-06-03T06:22:33 [key 17] add ok 15/70 session=15
+2026-06-03T06:22:33 [key 17] add ok 16/70 session=16
+2026-06-03T06:22:34 [key 17] add ok 17/70 session=17
+2026-06-03T06:22:35 [key 17] add ok 18/70 session=18
+2026-06-03T06:22:35 [key 17] add ok 19/70 session=19
+2026-06-03T06:22:36 [key 17] add ok 20/70 session=20
+2026-06-03T06:22:37 [key 17] add ok 21/70 session=21
+2026-06-03T06:22:37 [key 17] add ok 22/70 session=22
+2026-06-03T06:22:38 [key 17] add ok 23/70 session=23
+2026-06-03T06:22:39 [key 17] add ok 24/70 session=24
+2026-06-03T06:22:40 [key 17] add ok 25/70 session=25
+2026-06-03T06:22:40 [key 17] add ok 26/70 session=26
+2026-06-03T06:22:41 [key 17] add ok 27/70 session=27
+2026-06-03T06:22:42 [key 17] add ok 28/70 session=28
+2026-06-03T06:22:42 [key 17] add ok 29/70 session=29
+2026-06-03T06:22:43 [key 17] add ok 30/70 session=30
+2026-06-03T06:22:44 [key 17] add ok 31/70 session=31
+2026-06-03T06:22:44 [key 17] add ok 32/70 session=32
+2026-06-03T06:22:45 [key 17] add ok 33/70 session=33
+2026-06-03T06:22:46 [key 17] add ok 34/70 session=34
+2026-06-03T06:22:46 [key 17] add ok 35/70 session=35
+2026-06-03T06:22:47 [key 17] add ok 36/70 session=36
+2026-06-03T06:22:48 [key 17] add ok 37/70 session=37
+2026-06-03T06:22:49 [key 17] add ok 38/70 session=38
+2026-06-03T06:22:49 [key 17] add ok 39/70 session=39
+2026-06-03T06:22:50 [key 17] add ok 40/70 session=40
+2026-06-03T06:22:51 [key 17] add ok 41/70 session=41
+2026-06-03T06:22:51 [key 17] add ok 42/70 session=42
+2026-06-03T06:22:52 [key 17] add ok 43/70 session=43
+2026-06-03T06:22:53 [key 17] add ok 44/70 session=44
+2026-06-03T06:22:53 [key 17] add ok 45/70 session=45
+2026-06-03T06:22:54 [key 17] add ok 46/70 session=46
+2026-06-03T06:22:55 [key 17] add ok 47/70 session=47
+2026-06-03T06:22:55 [key 17] add ok 48/70 session=48
+2026-06-03T06:22:56 [key 17] add ok 49/70 session=49
+2026-06-03T06:22:57 [key 17] add ok 50/70 session=50
+2026-06-03T06:22:57 [key 17] add ok 51/70 session=51
+2026-06-03T06:22:58 [key 17] add ok 52/70 session=52
+2026-06-03T06:22:59 [key 17] add ok 53/70 session=53
+2026-06-03T06:22:59 [key 17] add ok 54/70 session=54
+2026-06-03T06:23:00 [key 17] add ok 55/70 session=55
+2026-06-03T06:23:01 [key 17] add ok 56/70 session=56
+2026-06-03T06:23:01 [key 17] add ok 57/70 session=57
+2026-06-03T06:23:02 [key 17] add ok 58/70 session=58
+2026-06-03T06:23:03 [key 17] add ok 59/70 session=59
+2026-06-03T06:23:04 [key 17] add ok 60/70 session=60
+2026-06-03T06:23:05 [key 17] add ok 61/70 session=61
+2026-06-03T06:23:06 [key 17] add ok 62/70 session=62
+2026-06-03T06:23:06 [key 17] add ok 63/70 session=63
+2026-06-03T06:23:07 [key 17] add ok 64/70 session=64
+2026-06-03T06:23:08 [key 17] add ok 65/70 session=65
+2026-06-03T06:23:08 [key 17] add ok 66/70 session=66
+2026-06-03T06:23:09 [key 17] add ok 67/70 session=67
+2026-06-03T06:23:10 [key 17] add ok 68/70 session=68
+2026-06-03T06:23:11 [key 17] add ok 69/70 session=69
+2026-06-03T06:23:11 [key 17] add ok 70/70 session=70
+2026-06-03T06:23:14 [key 17] qa 1/169
+2026-06-03T06:24:13 [key 17] qa 25/169
+2026-06-03T06:25:12 [key 17] qa 50/169
+2026-06-03T06:26:13 [key 17] qa 75/169
+2026-06-03T06:27:12 [key 17] qa 100/169
+2026-06-03T06:28:13 [key 17] qa 125/169
+2026-06-03T06:29:15 [key 17] qa 150/169
+2026-06-03T06:30:03 [key 17] qa 169/169
+2026-06-03T06:30:03 [key 17] complete

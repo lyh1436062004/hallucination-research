@@ -1,0 +1,153 @@
+[config] model=deepseek-chat temperature=0 base_url=https://api.deepseek.com key_prefix=sk-1da4d
+[resume] existing=19 pending=3448 workers=8
+[progress] written=25/3467
+[progress] written=50/3467
+[progress] written=75/3467
+[progress] written=100/3467
+[progress] written=125/3467
+[progress] written=150/3467
+[progress] written=175/3467
+[progress] written=200/3467
+[progress] written=225/3467
+[retry] judge attempt=1/3 error=Unterminated string starting at: line 3 column 16 (char 40); sleep=2s
+[progress] written=250/3467
+[retry] judge attempt=2/3 error=Unterminated string starting at: line 3 column 16 (char 40); sleep=4s
+[progress] written=275/3467
+[retry] judge attempt=1/3 error=Unterminated string starting at: line 3 column 16 (char 40); sleep=2s
+[progress] written=300/3467
+[progress] written=325/3467
+[progress] written=350/3467
+[progress] written=375/3467
+[progress] written=400/3467
+[progress] written=425/3467
+[progress] written=450/3467
+[progress] written=475/3467
+[progress] written=500/3467
+[progress] written=525/3467
+[progress] written=550/3467
+[progress] written=575/3467
+[progress] written=600/3467
+[progress] written=625/3467
+[progress] written=650/3467
+[progress] written=675/3467
+[progress] written=700/3467
+[progress] written=725/3467
+[progress] written=750/3467
+[progress] written=775/3467
+[progress] written=800/3467
+[progress] written=825/3467
+[progress] written=850/3467
+[progress] written=875/3467
+[progress] written=900/3467
+[progress] written=925/3467
+[progress] written=950/3467
+[progress] written=975/3467
+[progress] written=1000/3467
+[progress] written=1025/3467
+[progress] written=1050/3467
+[progress] written=1075/3467
+[progress] written=1100/3467
+[progress] written=1125/3467
+[progress] written=1150/3467
+[progress] written=1175/3467
+[progress] written=1200/3467
+[retry] judge attempt=1/3 error=Unterminated string starting at: line 3 column 16 (char 40); sleep=2s
+[progress] written=1225/3467
+[progress] written=1250/3467
+[progress] written=1275/3467
+[progress] written=1300/3467
+[progress] written=1325/3467
+[progress] written=1350/3467
+[progress] written=1375/3467
+[progress] written=1400/3467
+[retry] judge attempt=1/3 error=Expecting ',' delimiter: line 3 column 1212 (char 1236); sleep=2s
+[progress] written=1425/3467
+[retry] judge attempt=2/3 error=Unterminated string starting at: line 3 column 16 (char 40); sleep=4s
+[progress] written=1450/3467
+[retry] judge attempt=1/3 error=Unterminated string starting at: line 3 column 16 (char 40); sleep=2s
+[progress] written=1475/3467
+[progress] written=1500/3467
+[progress] written=1525/3467
+[progress] written=1550/3467
+[progress] written=1575/3467
+[progress] written=1600/3467
+[progress] written=1625/3467
+[progress] written=1650/3467
+[progress] written=1675/3467
+[progress] written=1700/3467
+[progress] written=1725/3467
+[progress] written=1750/3467
+[progress] written=1775/3467
+[progress] written=1800/3467
+[progress] written=1825/3467
+[progress] written=1850/3467
+[progress] written=1875/3467
+[progress] written=1900/3467
+[progress] written=1925/3467
+[progress] written=1950/3467
+[progress] written=1975/3467
+[progress] written=2000/3467
+[progress] written=2025/3467
+[progress] written=2050/3467
+[retry] judge attempt=1/3 error=Unterminated string starting at: line 3 column 16 (char 40); sleep=2s
+[progress] written=2075/3467
+[progress] written=2100/3467
+[progress] written=2125/3467
+[progress] written=2150/3467
+[progress] written=2175/3467
+[progress] written=2200/3467
+[progress] written=2225/3467
+[progress] written=2250/3467
+[progress] written=2275/3467
+[progress] written=2300/3467
+[progress] written=2325/3467
+[progress] written=2350/3467
+[progress] written=2375/3467
+[progress] written=2400/3467
+[progress] written=2425/3467
+[progress] written=2450/3467
+[progress] written=2475/3467
+[progress] written=2500/3467
+[progress] written=2525/3467
+[progress] written=2550/3467
+[progress] written=2575/3467
+[progress] written=2600/3467
+[progress] written=2625/3467
+[retry] judge attempt=1/3 error=Unterminated string starting at: line 3 column 16 (char 40); sleep=2s
+[progress] written=2650/3467
+[progress] written=2675/3467
+[progress] written=2700/3467
+[progress] written=2725/3467
+[progress] written=2750/3467
+[progress] written=2775/3467
+[progress] written=2800/3467
+[progress] written=2825/3467
+[progress] written=2850/3467
+[progress] written=2875/3467
+[progress] written=2900/3467
+[progress] written=2925/3467
+[progress] written=2950/3467
+[progress] written=2975/3467
+[progress] written=3000/3467
+[progress] written=3025/3467
+[progress] written=3050/3467
+[progress] written=3075/3467
+[progress] written=3100/3467
+[progress] written=3125/3467
+[progress] written=3150/3467
+[retry] judge attempt=1/3 error=Unterminated string starting at: line 3 column 16 (char 40); sleep=2s
+[progress] written=3175/3467
+[progress] written=3200/3467
+[progress] written=3225/3467
+[progress] written=3250/3467
+[progress] written=3275/3467
+[progress] written=3300/3467
+[progress] written=3325/3467
+[progress] written=3350/3467
+[progress] written=3375/3467
+[progress] written=3400/3467
+[progress] written=3425/3467
+[progress] written=3450/3467
+[progress] written=3467/3467
+[done] wrote D:\幻觉\outputs\a2_3way\mem0_medium_3way.jsonl
+[done] wrote D:\幻觉\outputs\a2_3way\mem0_medium_3way_report.md

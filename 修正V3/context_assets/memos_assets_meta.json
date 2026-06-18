@@ -1,0 +1,15 @@
+{
+  "backend": "memos",
+  "scope": "a",
+  "n_assets": 352,
+  "limit": 0,
+  "isolated_key_prefix": "sk-9df4e",
+  "built_at": "2026-05-31T23:59:08",
+  "determinism_check": {
+    "checked": true,
+    "n1": 6,
+    "n2": 6,
+    "identical": true,
+    "note": "deterministic"
+  }
+}

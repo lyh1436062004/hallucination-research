@@ -1,0 +1,15 @@
+{
+  "backend": "supermemory",
+  "scope": "a",
+  "n_assets": 352,
+  "limit": 0,
+  "isolated_key_prefix": "sk-9df4e",
+  "built_at": "2026-06-01T00:13:10",
+  "determinism_check": {
+    "checked": true,
+    "n1": 2,
+    "n2": 2,
+    "identical": true,
+    "note": "deterministic"
+  }
+}

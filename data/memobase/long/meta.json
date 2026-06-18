@@ -1,0 +1,18 @@
+{
+  "system": "memobase",
+  "dataset": "long",
+  "n_questions": 3467,
+  "n_users": 20,
+  "baseline_CHO": {
+    "correct": 892,
+    "hallucination": 231,
+    "omission": 2344
+  },
+  "raw_memories_nonempty": 3424,
+  "raw_nonempty_rate": 98.8,
+  "judge": "gold_only",
+  "model": "deepseek-chat",
+  "temperature": 0,
+  "source_path": "D:\\幻觉\\outputs\\baseline_full\\memobase_long\\memobase_long_qa.jsonl",
+  "note": "本地Docker; 完整"
+}

@@ -1,0 +1,18 @@
+{
+  "system": "memobase",
+  "dataset": "medium",
+  "n_questions": 3467,
+  "n_users": 20,
+  "baseline_CHO": {
+    "correct": 1016,
+    "hallucination": 356,
+    "omission": 2095
+  },
+  "raw_memories_nonempty": 3424,
+  "raw_nonempty_rate": 98.8,
+  "judge": "gold_only",
+  "model": "deepseek-chat",
+  "temperature": 0,
+  "source_path": "D:\\幻觉\\outputs\\baseline_full\\memobase_medium\\memobase_medium_qa.jsonl",
+  "note": "本地Docker部署; 完整; 500token窗口"
+}

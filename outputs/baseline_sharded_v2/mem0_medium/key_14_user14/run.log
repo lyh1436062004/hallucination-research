@@ -1,0 +1,78 @@
+2026-06-03T05:57:45 [key 14] start user14 namespace=Steven Miller_mem0_medium_key14_base_v2 key_prefix=m0-YrISo
+2026-06-03T05:57:47 [mem0] reset namespace: Steven Miller_mem0_medium_key14_base_v2
+2026-06-03T05:57:48 [key 14] add ok 1/67 session=1
+2026-06-03T05:57:48 [key 14] add ok 2/67 session=2
+2026-06-03T05:57:49 [key 14] add ok 3/67 session=3
+2026-06-03T05:57:50 [key 14] add ok 4/67 session=4
+2026-06-03T05:57:50 [key 14] add ok 5/67 session=5
+2026-06-03T05:57:51 [key 14] add ok 6/67 session=6
+2026-06-03T05:57:51 [key 14] add ok 7/67 session=7
+2026-06-03T05:57:52 [key 14] add ok 8/67 session=8
+2026-06-03T05:57:53 [key 14] add ok 9/67 session=9
+2026-06-03T05:57:53 [key 14] add ok 10/67 session=10
+2026-06-03T05:57:54 [key 14] add ok 11/67 session=11
+2026-06-03T05:57:54 [key 14] add ok 12/67 session=12
+2026-06-03T05:57:55 [key 14] add ok 13/67 session=13
+2026-06-03T05:57:56 [key 14] add ok 14/67 session=14
+2026-06-03T05:57:56 [key 14] add ok 15/67 session=15
+2026-06-03T05:59:25 [key 14] start user14 namespace=Steven Miller_mem0_medium_key14_base_v2 key_prefix=m0-YrISo
+2026-06-03T05:59:27 [key 14] add ok 17/67 session=17
+2026-06-03T05:59:27 [key 14] add ok 18/67 session=18
+2026-06-03T05:59:28 [key 14] add ok 19/67 session=19
+2026-06-03T05:59:29 [key 14] add ok 20/67 session=20
+2026-06-03T05:59:29 [key 14] add ok 21/67 session=21
+2026-06-03T05:59:30 [key 14] add ok 22/67 session=22
+2026-06-03T05:59:31 [key 14] add ok 23/67 session=23
+2026-06-03T05:59:31 [key 14] add ok 24/67 session=24
+2026-06-03T05:59:32 [key 14] add ok 25/67 session=25
+2026-06-03T05:59:33 [key 14] add ok 26/67 session=26
+2026-06-03T05:59:33 [key 14] add ok 27/67 session=27
+2026-06-03T05:59:34 [key 14] add ok 28/67 session=28
+2026-06-03T05:59:35 [key 14] add ok 29/67 session=29
+2026-06-03T05:59:35 [key 14] add ok 30/67 session=30
+2026-06-03T05:59:36 [key 14] add ok 31/67 session=31
+2026-06-03T05:59:37 [key 14] add ok 32/67 session=32
+2026-06-03T05:59:37 [key 14] add ok 33/67 session=33
+2026-06-03T05:59:38 [key 14] add ok 34/67 session=34
+2026-06-03T05:59:39 [key 14] add ok 35/67 session=35
+2026-06-03T05:59:40 [key 14] add ok 36/67 session=36
+2026-06-03T05:59:40 [key 14] add ok 37/67 session=37
+2026-06-03T05:59:41 [key 14] add ok 38/67 session=38
+2026-06-03T05:59:41 [key 14] add ok 39/67 session=39
+2026-06-03T05:59:42 [key 14] add ok 40/67 session=40
+2026-06-03T05:59:43 [key 14] add ok 41/67 session=41
+2026-06-03T05:59:43 [key 14] add ok 42/67 session=42
+2026-06-03T05:59:44 [key 14] add ok 43/67 session=43
+2026-06-03T05:59:45 [key 14] add ok 44/67 session=44
+2026-06-03T05:59:46 [key 14] add ok 45/67 session=45
+2026-06-03T05:59:46 [key 14] add ok 46/67 session=46
+2026-06-03T05:59:47 [key 14] add ok 47/67 session=47
+2026-06-03T05:59:48 [key 14] add ok 48/67 session=48
+2026-06-03T05:59:48 [key 14] add ok 49/67 session=49
+2026-06-03T05:59:49 [key 14] add ok 50/67 session=50
+2026-06-03T05:59:50 [key 14] add ok 51/67 session=51
+2026-06-03T05:59:50 [key 14] add ok 52/67 session=52
+2026-06-03T05:59:51 [key 14] add ok 53/67 session=53
+2026-06-03T05:59:52 [key 14] add ok 54/67 session=54
+2026-06-03T05:59:52 [key 14] add ok 55/67 session=55
+2026-06-03T05:59:53 [key 14] add ok 56/67 session=56
+2026-06-03T05:59:54 [key 14] add ok 57/67 session=57
+2026-06-03T05:59:54 [key 14] add ok 58/67 session=58
+2026-06-03T05:59:55 [key 14] add ok 59/67 session=59
+2026-06-03T05:59:56 [key 14] add ok 60/67 session=60
+2026-06-03T05:59:56 [key 14] add ok 61/67 session=61
+2026-06-03T05:59:57 [key 14] add ok 62/67 session=62
+2026-06-03T05:59:58 [key 14] add ok 63/67 session=63
+2026-06-03T05:59:58 [key 14] add ok 64/67 session=64
+2026-06-03T05:59:59 [key 14] add ok 65/67 session=65
+2026-06-03T06:00:00 [key 14] add ok 66/67 session=66
+2026-06-03T06:00:00 [key 14] add ok 67/67 session=67
+2026-06-03T06:00:04 [key 14] qa 1/159
+2026-06-03T06:01:09 [key 14] qa 25/159
+2026-06-03T06:02:14 [key 14] qa 50/159
+2026-06-03T06:03:19 [key 14] qa 75/159
+2026-06-03T06:04:24 [key 14] qa 100/159
+2026-06-03T06:05:25 [key 14] qa 125/159
+2026-06-03T06:06:27 [key 14] qa 150/159
+2026-06-03T06:06:50 [key 14] qa 159/159
+2026-06-03T06:06:50 [key 14] complete

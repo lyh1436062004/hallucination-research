@@ -1,0 +1,8 @@
+{
+  "model": "sonnet",
+  "cleanupPeriodDays": 365,
+  "includeCoAuthoredBy": false,
+  "permissions": {
+    "defaultMode": "plan"
+  }
+}

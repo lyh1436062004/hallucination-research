@@ -1,0 +1,10 @@
+=== assets backend=memos scope=a limit=0 key=sk-9df4e ===
+  [memos] det={'checked': True, 'n1': 6, 'n2': 6, 'identical': True, 'note': 'deterministic'}
+  [memos] q50
+  [memos] q100
+  [memos] q150
+  [memos] q200
+  [memos] q250
+  [memos] q300
+  [memos] q350
+[memos] DONE n=352 det={'checked': True, 'n1': 6, 'n2': 6, 'identical': True, 'note': 'deterministic'} -> D:\»Ã¾õ\ĞŞÕıV3\context_assets\memos_assets.jsonl
